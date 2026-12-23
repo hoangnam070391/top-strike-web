@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-Du4Z2V5X.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cjjx9eBC.css">
+    <script type="module" crossorigin src="./assets/index-DTAssQmM.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C_baPrVt.css">
   </head>
   <body>
     <div id="game"></div>
@@ -19,11 +19,13 @@
         <div id="aim-stick" class="stick" hidden><i></i></div>
         <div id="touch-buttons">
           <button class="ui" id="touch-use" hidden>USE</button>
+          <button class="ui" id="touch-scope" hidden>Scope</button>
           <button class="ui" id="touch-crouch">Crouch</button>
           <button class="ui" id="touch-reload">Reload</button>
         </div>
         <div id="touch-slots"></div>
         <button class="ui" id="touch-scores">Scores</button>
+        <button class="ui" id="touch-buy" hidden>Buy</button>
       </div>
       <div id="top">
         <div id="score-bar">
@@ -39,6 +41,7 @@
       <div id="results"></div>
       <div id="vitals">
         <div id="money" hidden><img src="assets/sprites/icon_money.png" alt="" /><span></span></div>
+        <div id="armor" hidden><img src="assets/guns/armor.svg" alt="" /><b id="armor-value"></b><div class="bar"><i id="armor-fill"></i></div></div>
         <div id="health"><img src="assets/sprites/icon_health.png" alt="" /><b id="hp">100</b><div class="bar"><i id="hp-fill"></i></div></div>
       </div>
       <div id="gear"><div id="slots"></div><div id="ammo-box"><div id="ammo"></div><div id="mag"><i></i></div></div></div>
@@ -46,7 +49,7 @@
       <div id="death" class="panel" hidden>
         <div id="killer"></div>
         <div id="death-status"></div>
-        <div id="loadout"></div>
+        <button class="ui" id="change-weapons">Change weapons</button>
       </div>
       <div id="buy" class="panel" hidden></div>
       <div id="action-bar" hidden><div id="action-fill"></div><span id="action-label"></span></div>
