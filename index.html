@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-CEITRVzd.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-WIiU4DkJ.css">
+    <script type="module" crossorigin src="./assets/index-Du4Z2V5X.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cjjx9eBC.css">
   </head>
   <body>
     <div id="game"></div>
@@ -25,25 +25,35 @@
         <div id="touch-slots"></div>
         <button class="ui" id="touch-scores">Scores</button>
       </div>
-      <div id="clock"></div>
-      <div id="team-score"></div>
+      <div id="top">
+        <div id="score-bar">
+          <div id="side-a" class="side"><span class="label"></span><span class="pips"></span><b></b></div>
+          <div id="clock-box"><img id="clock-bomb" src="assets/sprites/icon_bomb.png" alt="" hidden /><span id="clock"></span></div>
+          <div id="side-b" class="side"><b></b><span class="pips"></span><span class="label"></span></div>
+        </div>
+        <div id="team-score"></div>
+        <div id="hint"></div>
+      </div>
       <div id="killfeed"></div>
       <div id="message"></div>
       <div id="results"></div>
-      <div id="health"><span class="icon">+</span><b id="hp">100</b></div>
-      <div id="money" hidden></div>
-      <div id="gear"><div id="slots"></div><div id="ammo"></div></div>
-      <div id="scoreboard" hidden><table><thead><tr><th>Player</th><th>K</th><th>D</th></tr></thead><tbody></tbody></table></div>
+      <div id="vitals">
+        <div id="money" hidden><img src="assets/sprites/icon_money.png" alt="" /><span></span></div>
+        <div id="health"><img src="assets/sprites/icon_health.png" alt="" /><b id="hp">100</b><div class="bar"><i id="hp-fill"></i></div></div>
+      </div>
+      <div id="gear"><div id="slots"></div><div id="ammo-box"><div id="ammo"></div><div id="mag"><i></i></div></div></div>
+      <div id="scoreboard" hidden></div>
       <div id="death" class="panel" hidden>
+        <div id="killer"></div>
         <div id="death-status"></div>
         <div id="loadout"></div>
       </div>
       <div id="buy" class="panel" hidden></div>
-      <div id="hint"></div>
       <div id="action-bar" hidden><div id="action-fill"></div><span id="action-label"></span></div>
       <button id="menu-button" class="ui">Menu</button>
       <div id="menu" class="panel" hidden>
-        <button class="ui" id="resume">Resume</button>
+        <h2>Menu</h2>
+        <button class="ui primary" id="resume">Resume</button>
         <button class="ui" id="open-settings">Settings</button>
         <button class="ui" id="leave">Leave match</button>
       </div>
@@ -54,24 +64,29 @@
       <div class="shade"></div>
       <div class="menu-box">
         <h1>TOP<span>STRIKE</span></h1>
-        <label>Name <input id="nickname" maxlength="16" /></label>
-        <button class="ui big" id="play-online">Play online</button>
-        <label>Server <input id="server" /></label>
-        <button class="ui" id="play-offline">Practice vs bots</button>
-        <label>Bots
-          <select id="bot-skill"><option value="easy">Easy</option><option value="normal" selected>Normal</option><option value="hard">Hard</option></select>
-        </label>
-        <button class="ui" id="menu-settings">Settings</button>
-        <div id="menu-status"></div>
+        <p class="tagline">Top-down tactical shooter</p>
+        <label class="field">Name <input id="nickname" maxlength="16" spellcheck="false" autocomplete="off" /></label>
+        <button class="ui primary big" id="play-online">Play online</button>
+        <details id="server-box"><summary>Server address</summary><input id="server" spellcheck="false" autocomplete="off" aria-label="Server address" /></details>
+        <div id="menu-status" role="status"></div>
+        <div class="practice">
+          <div id="bot-skill" class="segments" role="radiogroup" aria-label="Bot skill">
+            <label><input type="radio" name="bots" value="easy" /><span>Easy</span></label>
+            <label><input type="radio" name="bots" value="normal" checked /><span>Normal</span></label>
+            <label><input type="radio" name="bots" value="hard" /><span>Hard</span></label>
+          </div>
+          <button class="ui" id="play-offline">Practice vs bots</button>
+        </div>
+        <button class="ui quiet" id="menu-settings">Settings</button>
       </div>
+      <div id="menu-keys"></div>
     </div>
 
     <div id="settings" class="panel" hidden>
       <h2>Settings</h2>
-      <label>Volume <input type="range" id="volume" min="0" max="1" step="0.05" /></label>
+      <label class="field">Volume <input type="range" id="volume" min="0" max="1" step="0.05" /><output id="volume-value"></output></label>
       <div id="bindings"></div>
-      <button class="ui" id="reset-keys">Default keys</button>
-      <button class="ui" id="close-settings">Close</button>
+      <div class="row"><button class="ui quiet" id="reset-keys">Default keys</button><button class="ui primary" id="close-settings">Done</button></div>
     </div>
 
     <div id="loading">Loading…</div>
