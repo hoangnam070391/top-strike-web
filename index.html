@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-DTAssQmM.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C_baPrVt.css">
+    <script type="module" crossorigin src="./assets/index-C0t4LIct.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cj0XnY52.css">
   </head>
   <body>
     <div id="game"></div>
@@ -33,29 +33,43 @@
           <div id="clock-box"><img id="clock-bomb" src="assets/sprites/icon_bomb.png" alt="" hidden /><span id="clock"></span></div>
           <div id="side-b" class="side"><b></b><span class="pips"></span><span class="label"></span></div>
         </div>
-        <div id="team-score"></div>
         <div id="hint"></div>
       </div>
-      <div id="killfeed"></div>
-      <div id="message"></div>
-      <div id="results"></div>
-      <div id="vitals">
-        <div id="money" hidden><img src="assets/sprites/icon_money.png" alt="" /><span></span></div>
-        <div id="armor" hidden><img src="assets/guns/armor.svg" alt="" /><b id="armor-value"></b><div class="bar"><i id="armor-fill"></i></div></div>
-        <div id="health"><img src="assets/sprites/icon_health.png" alt="" /><b id="hp">100</b><div class="bar"><i id="hp-fill"></i></div></div>
+      <div id="map-corner">
+        <canvas id="radar"></canvas>
+        <div id="map-line"><span id="place"></span><button id="menu-button" class="ui">Menu</button></div>
+        <div id="perf" hidden></div>
+        <div id="tip" hidden></div>
       </div>
-      <div id="gear"><div id="slots"></div><div id="ammo-box"><div id="ammo"></div><div id="mag"><i></i></div></div></div>
-      <div id="scoreboard" hidden></div>
+      <div id="big-map" hidden><canvas id="big-map-canvas"></canvas></div>
+      <div id="killfeed"></div>
+      <div id="banner" role="status" hidden></div>
+      <div id="hurt"></div>
+      <div id="vitals">
+        <div id="radio"></div>
+        <div id="money" hidden><img src="assets/sprites/icon_money.png" alt="" /><span></span></div>
+        <div id="body-box">
+          <div id="health"><img src="assets/sprites/icon_health.png" alt="" /><b id="hp">100</b><div class="bar"><i id="hp-fill"></i></div></div>
+          <div id="armor"><img id="armor-icon" src="assets/guns/armor.svg" alt="" /><b id="armor-value"></b><div class="bar"><i id="armor-fill"></i></div></div>
+          <img id="kit" src="assets/ui/kit.svg" alt="Defuse kit" hidden />
+        </div>
+      </div>
+      <div id="gear">
+        <div id="slots"></div>
+        <div id="ammo-box"><div id="ammo"></div><div id="mag"><i></i></div></div>
+      </div>
+      <div id="prompt" hidden></div>
+      <div id="action-bar" hidden><div id="action-fill"></div><span id="action-label"></span></div>
       <div id="death" class="panel" hidden>
         <div id="killer"></div>
         <div id="death-status"></div>
         <button class="ui" id="change-weapons">Change weapons</button>
       </div>
+      <div id="spectate" hidden></div>
+      <div id="scoreboard" hidden></div>
       <div id="buy" class="panel" hidden></div>
-      <div id="action-bar" hidden><div id="action-fill"></div><span id="action-label"></span></div>
-      <button id="menu-button" class="ui">Menu</button>
       <div id="menu" class="panel" hidden>
-        <h2>Menu</h2>
+        <h2 id="menu-title">Menu</h2>
         <button class="ui primary" id="resume">Resume</button>
         <button class="ui" id="open-settings">Settings</button>
         <button class="ui" id="leave">Leave match</button>
@@ -65,31 +79,49 @@
 
     <div id="main-menu">
       <div class="shade"></div>
-      <div class="menu-box">
+      <div class="menu-rail">
         <h1>TOP<span>STRIKE</span></h1>
         <p class="tagline">Top-down tactical shooter</p>
-        <label class="field">Name <input id="nickname" maxlength="16" spellcheck="false" autocomplete="off" /></label>
-        <button class="ui primary big" id="play-online">Play online</button>
-        <details id="server-box"><summary>Server address</summary><input id="server" spellcheck="false" autocomplete="off" aria-label="Server address" /></details>
-        <div id="menu-status" role="status"></div>
-        <div class="practice">
-          <div id="bot-skill" class="segments" role="radiogroup" aria-label="Bot skill">
-            <label><input type="radio" name="bots" value="easy" /><span>Easy</span></label>
-            <label><input type="radio" name="bots" value="normal" checked /><span>Normal</span></label>
-            <label><input type="radio" name="bots" value="hard" /><span>Hard</span></label>
-          </div>
-          <button class="ui" id="play-offline">Practice vs bots</button>
-        </div>
-        <button class="ui quiet" id="menu-settings">Settings</button>
+        <nav>
+          <button data-page="practice">Play vs bots</button>
+          <button data-page="online">Play online</button>
+          <button data-page="help">How to play</button>
+          <button id="menu-settings">Settings</button>
+        </nav>
+        <label class="name">Your name <input id="nickname" maxlength="16" spellcheck="false" autocomplete="off" /></label>
       </div>
-      <div id="menu-keys"></div>
+
+      <section class="menu-page" id="page-practice">
+        <div class="choice"><h3>Mode</h3><div class="segments" id="pick-mode"></div><p id="mode-text"></p></div>
+        <div class="choice"><h3>Map</h3><div id="map-cards" role="radiogroup" aria-label="Map"></div></div>
+        <div class="choice-row">
+          <div class="choice" id="side-choice"><h3>Your side</h3><div class="segments" id="pick-side"></div></div>
+          <div class="choice"><h3>Bots</h3><div class="segments" id="pick-bots"></div></div>
+        </div>
+        <button class="ui primary big" id="play-offline">Play</button>
+      </section>
+
+      <section class="menu-page" id="page-online" hidden>
+        <h2>Play with friends</h2>
+        <p>Everyone who opens the same server lands in the same match. Bots fill the empty places.</p>
+        <label class="field">Server <input id="server" spellcheck="false" autocomplete="off" /></label>
+        <div id="menu-status" role="status"></div>
+        <button class="ui primary big" id="play-online">Join match</button>
+      </section>
+
+      <section class="menu-page" id="page-help" hidden></section>
     </div>
 
     <div id="settings" class="panel" hidden>
-      <h2>Settings</h2>
-      <label class="field">Volume <input type="range" id="volume" min="0" max="1" step="0.05" /><output id="volume-value"></output></label>
-      <div id="bindings"></div>
-      <div class="row"><button class="ui quiet" id="reset-keys">Default keys</button><button class="ui primary" id="close-settings">Done</button></div>
+      <header><h2>Settings</h2>
+        <nav><button data-tab="game">Game</button><button data-tab="crosshair">Crosshair</button><button data-tab="mouse">Mouse</button><button data-tab="sound">Sound</button><button data-tab="keys">Keys</button></nav>
+      </header>
+      <div class="page" id="set-game"></div>
+      <div class="page" id="set-crosshair"><canvas id="crosshair-preview" width="240" height="240"></canvas><div id="crosshair-rows"></div></div>
+      <div class="page" id="set-mouse"></div>
+      <div class="page" id="set-sound"></div>
+      <div class="page" id="set-keys"><div id="bindings"></div><button class="ui quiet" id="reset-keys">Default keys</button></div>
+      <footer><button class="ui primary" id="close-settings">Done</button></footer>
     </div>
 
     <div id="loading">Loading…</div>
