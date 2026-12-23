@@ -4,12 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-C0t4LIct.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cj0XnY52.css">
+    <script type="module" crossorigin src="./assets/index-C-BJyAx9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BiJLHuWh.css">
   </head>
   <body>
     <div id="game"></div>
-    <div id="vignette"></div>
     <div id="flash"></div>
 
     <div id="hud" hidden>
@@ -25,6 +24,8 @@
         </div>
         <div id="touch-slots"></div>
         <button class="ui" id="touch-scores">Scores</button>
+        <button class="ui" id="touch-team" hidden>Team</button>
+        <button class="ui" id="touch-forward" hidden>Hold: 4x speed</button>
         <button class="ui" id="touch-buy" hidden>Buy</button>
       </div>
       <div id="top">
@@ -66,7 +67,10 @@
         <button class="ui" id="change-weapons">Change weapons</button>
       </div>
       <div id="spectate" hidden></div>
+      <div id="forward" hidden></div>
+      <div id="commands" class="panel" hidden></div>
       <div id="scoreboard" hidden></div>
+      <div id="result" class="panel" hidden></div>
       <div id="buy" class="panel" hidden></div>
       <div id="menu" class="panel" hidden>
         <h2 id="menu-title">Menu</h2>
@@ -85,6 +89,7 @@
         <nav>
           <button data-page="practice">Play vs bots</button>
           <button data-page="online">Play online</button>
+          <button data-page="career">Career</button>
           <button data-page="help">How to play</button>
           <button id="menu-settings">Settings</button>
         </nav>
@@ -92,7 +97,13 @@
       </div>
 
       <section class="menu-page" id="page-practice">
-        <div class="choice"><h3>Mode</h3><div class="segments" id="pick-mode"></div><p id="mode-text"></p></div>
+        <div>
+          <div class="choice-row">
+            <div class="choice"><h3>Mode</h3><div class="segments" id="pick-mode"></div></div>
+            <div class="choice" id="length-choice"><h3>Match</h3><div class="segments" id="pick-length"></div></div>
+          </div>
+          <p id="mode-text"></p>
+        </div>
         <div class="choice"><h3>Map</h3><div id="map-cards" role="radiogroup" aria-label="Map"></div></div>
         <div class="choice-row">
           <div class="choice" id="side-choice"><h3>Your side</h3><div class="segments" id="pick-side"></div></div>
@@ -105,10 +116,12 @@
         <h2>Play with friends</h2>
         <p>Everyone who opens the same server lands in the same match. Bots fill the empty places.</p>
         <label class="field">Server <input id="server" spellcheck="false" autocomplete="off" /></label>
+        <div class="choice"><h3>Your side</h3><div class="segments" id="pick-online-side"></div></div>
         <div id="menu-status" role="status"></div>
         <button class="ui primary big" id="play-online">Join match</button>
       </section>
 
+      <section class="menu-page" id="page-career" hidden></section>
       <section class="menu-page" id="page-help" hidden></section>
     </div>
 
