@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-U1-vNSA4.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-s42Ec6TN.css">
+    <script type="module" crossorigin src="./assets/index-Cfn24m5W.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BNMZ4Bhb.css">
   </head>
   <body>
     <div id="game"></div>
@@ -115,7 +115,7 @@
           </div>
           <p id="mode-text"></p>
         </div>
-        <div class="choice"><h3>Map</h3><div id="map-cards" role="radiogroup" aria-label="Map"></div></div>
+        <div class="choice"><h3>Map</h3><div class="map-cards" id="map-cards" role="radiogroup" aria-label="Map"></div></div>
         <div class="choice-row">
           <div class="choice" id="side-choice"><h3>Your side</h3><div class="segments" id="pick-side"></div></div>
           <div class="choice"><h3>Bots</h3><div class="segments" id="pick-bots"></div><p id="bots-text">Your opponents get better or worse with you</p></div>
@@ -124,12 +124,26 @@
       </section>
 
       <section class="menu-page" id="page-online" hidden>
-        <h2>Play with friends</h2>
-        <p>Everyone who opens the same server lands in the same match. Bots fill the empty places.</p>
-        <label class="field">Server <input id="server" spellcheck="false" autocomplete="off" /></label>
-        <div class="choice"><h3>Your side</h3><div class="segments" id="pick-online-side"></div></div>
+        <div>
+          <div class="online-head"><h2>Play with friends</h2><label class="field">Server <input id="server" spellcheck="false" autocomplete="off" /></label></div>
+          <div id="online-now" role="status"></div>
+        </div>
+        <div id="online-choices" hidden>
+          <div>
+            <div class="choice-row">
+              <div class="choice"><h3>Mode</h3><div class="segments" id="pick-online-mode"></div></div>
+              <div class="choice" id="online-length"><h3>Match</h3><div class="segments" id="pick-online-length"></div></div>
+            </div>
+            <p id="online-mode-text"></p>
+          </div>
+          <div class="choice"><h3>Map</h3><div class="map-cards" id="online-map-cards" role="radiogroup" aria-label="Map"></div></div>
+        </div>
+        <div class="choice-row">
+          <div class="choice" id="online-side"><h3>Your side</h3><div class="segments" id="pick-online-side"></div></div>
+          <div class="choice" id="online-bots" hidden><h3>Bots</h3><div class="segments" id="pick-online-bots"></div></div>
+        </div>
         <div id="menu-status" role="status"></div>
-        <button class="ui primary big" id="play-online">Join match</button>
+        <div class="go"><button class="ui primary big" id="play-online">Join match</button><p id="online-note"></p></div>
       </section>
 
       <section class="menu-page" id="page-career" hidden></section>
