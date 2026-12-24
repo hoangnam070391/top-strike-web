@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-DyUIBDDt.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D-lShmOA.css">
+    <script type="module" crossorigin src="./assets/index-DTGtUx8Q.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-wqxcfYlo.css">
   </head>
   <body>
     <div id="game"></div>
@@ -77,6 +77,7 @@
         <h2 id="menu-title">Menu</h2>
         <button class="ui primary" id="resume">Resume</button>
         <button class="ui" id="open-settings">Settings</button>
+        <button class="ui fullscreen">Full screen</button>
         <button class="ui" id="leave">Leave match</button>
       </div>
       <div id="rotate">Turn your phone sideways to play</div>
@@ -93,8 +94,14 @@
           <button data-page="career">Career</button>
           <button data-page="help">How to play</button>
           <button id="menu-settings">Settings</button>
+          <button class="fullscreen">Full screen</button>
         </nav>
-        <label class="name">Your name <input id="nickname" maxlength="16" spellcheck="false" autocomplete="off" /></label>
+        <div id="today"></div>
+        <div id="player">
+          <div id="player-badge"></div>
+          <label class="name"><span>Your name</span><input id="nickname" maxlength="16" spellcheck="false" autocomplete="off" /></label>
+          <div id="player-rank"></div>
+        </div>
       </div>
 
       <section class="menu-page" id="page-practice">
@@ -110,7 +117,7 @@
           <div class="choice" id="side-choice"><h3>Your side</h3><div class="segments" id="pick-side"></div></div>
           <div class="choice"><h3>Bots</h3><div class="segments" id="pick-bots"></div></div>
         </div>
-        <button class="ui primary big" id="play-offline">Play</button>
+        <div class="go"><button class="ui primary big" id="play-offline">Play</button><p id="play-note"></p></div>
       </section>
 
       <section class="menu-page" id="page-online" hidden>
@@ -138,6 +145,6 @@
       <footer><button class="ui primary" id="close-settings">Done</button></footer>
     </div>
 
-    <div id="loading">Loading…</div>
+    <div id="loading"><div><h1>TOP<span>STRIKE</span></h1><i><u></u></i><p id="loading-text">Loading</p></div></div>
   </body>
 </html>
