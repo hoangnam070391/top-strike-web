@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-DTGtUx8Q.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-wqxcfYlo.css">
+    <script type="module" crossorigin src="./assets/index-Ch9l3p9w.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BTEhWDf9.css">
   </head>
   <body>
     <div id="game"></div>
@@ -41,6 +41,7 @@
         <div id="map-line"><span id="place"></span><button id="menu-button" class="ui">Menu</button></div>
         <div id="perf" hidden></div>
         <div id="tip" hidden></div>
+        <div id="range" class="panel" hidden></div>
       </div>
       <div id="big-map" hidden><canvas id="big-map-canvas"></canvas></div>
       <div id="killfeed"></div>
@@ -67,6 +68,7 @@
         <div id="death-status"></div>
         <button class="ui" id="change-weapons">Change weapons</button>
       </div>
+      <div id="range-result" class="panel" hidden></div>
       <div id="spectate" hidden></div>
       <div id="forward" hidden></div>
       <div id="commands" class="panel" hidden></div>
@@ -90,6 +92,7 @@
         <p class="tagline">Top-down tactical shooter</p>
         <nav>
           <button data-page="practice">Play vs bots</button>
+          <button class="to-range">Practice range</button>
           <button data-page="online">Play online</button>
           <button data-page="career">Career</button>
           <button data-page="help">How to play</button>
@@ -117,7 +120,7 @@
           <div class="choice" id="side-choice"><h3>Your side</h3><div class="segments" id="pick-side"></div></div>
           <div class="choice"><h3>Bots</h3><div class="segments" id="pick-bots"></div></div>
         </div>
-        <div class="go"><button class="ui primary big" id="play-offline">Play</button><p id="play-note"></p></div>
+        <div class="go"><button class="ui primary big" id="play-offline">Play</button><div><p id="play-note"></p><button class="ui to-range" id="range-first">Practice range first</button></div></div>
       </section>
 
       <section class="menu-page" id="page-online" hidden>
