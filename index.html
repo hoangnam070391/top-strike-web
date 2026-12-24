@@ -4,14 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-D0tQ5l7b.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-zfv20If3.css">
+    <script type="module" crossorigin src="./assets/index-B9vEA9SN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dxe41Kkj.css">
   </head>
   <body>
     <div id="game"></div>
-    <div id="flash"></div>
 
     <div id="hud" hidden>
+      <div id="flash"></div>
       <div id="touch">
         <div id="touch-pad"></div>
         <div id="move-stick" class="stick" hidden><i></i></div>
@@ -36,6 +36,7 @@
         </div>
         <div id="hint"></div>
       </div>
+      <div id="banner" role="status" hidden></div>
       <div id="map-corner">
         <canvas id="radar"></canvas>
         <div id="map-line"><span id="place"></span><button id="menu-button" class="ui">Menu</button></div>
@@ -45,7 +46,6 @@
       </div>
       <div id="big-map" hidden><canvas id="big-map-canvas"></canvas></div>
       <div id="killfeed"></div>
-      <div id="banner" role="status" hidden></div>
       <div id="hurt"></div>
       <div id="vitals">
         <div id="radio"></div>
@@ -144,7 +144,7 @@
       <div class="page" id="set-crosshair"><canvas id="crosshair-preview" width="240" height="240"></canvas><div id="crosshair-rows"></div></div>
       <div class="page" id="set-mouse"></div>
       <div class="page" id="set-sound"></div>
-      <div class="page" id="set-keys"><div id="bindings"></div><button class="ui quiet" id="reset-keys">Default keys</button></div>
+      <div class="page" id="set-keys"><div id="bindings"></div><div class="key-foot"><button class="ui quiet" id="reset-keys">Default keys</button><span id="key-note" role="status"></span></div></div>
       <footer><button class="ui primary" id="close-settings">Done</button></footer>
     </div>
 
