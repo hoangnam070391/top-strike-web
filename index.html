@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-ClaBCquI.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bf_015jd.css">
+    <script type="module" crossorigin src="./assets/index-CMz-TUgA.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DSRZWgVW.css">
     <link rel="preload" href="./assets/ui/menu_background.webp" as="image">
     <link rel="preload" href="./assets/maps/caravan.json?v=qIIurHTz" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/caravan_card.webp?v=MQVGrBwB" as="image">
@@ -15,11 +15,11 @@
     <link rel="preload" href="./assets/maps/frostworks_card.webp?v=TmQS-uTC" as="image">
     <link rel="preload" href="./assets/maps/lantern.json?v=LwY21PWI" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/lantern_card.webp?v=Jxf6IQv6" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-DnVWv6ZU.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-EAQhX_4F.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-CZ_l1vZd.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-DzgQvsQ0.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-Du7p265N.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-C6uCRqpu.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-WcHZ0Myo.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-DcpkDYXj.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-B269Zvo3.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-DPg3Mi44.js" crossorigin="">
   </head>
   <body>
     <div id="game"></div>
@@ -63,6 +63,7 @@
       <div id="hurt"></div>
       <div id="vitals">
         <div id="radio"></div>
+        <input id="say" type="text" autocomplete="off" spellcheck="false" placeholder="To your friends, Enter sends" aria-label="Write to your friends" hidden />
         <div id="money" hidden><img src="assets/sprites/icon_money.png" alt="" /><span></span></div>
         <div id="body-box">
           <div id="health"><img src="assets/sprites/icon_health.png" alt="" /><b id="hp">100</b><div class="bar"><i id="hp-fill"></i></div></div>
@@ -76,6 +77,7 @@
       </div>
       <div id="prompt" hidden></div>
       <div id="my-kill" role="status" hidden></div>
+      <div id="my-flash" role="status" hidden></div>
       <div id="action-bar" hidden><div id="action-fill"></div><span id="action-label"></span></div>
       <div id="death" class="panel" hidden>
         <div id="killer"></div>
