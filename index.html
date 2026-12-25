@@ -4,8 +4,22 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-B2-MXRfS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-87jZnji6.css">
+    <script type="module" crossorigin src="./assets/index-OhrqU9ds.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CAsixIp8.css">
+    <link rel="preload" href="./assets/ui/menu_background.webp" as="image">
+    <link rel="preload" href="./assets/maps/caravan.json?v=v9pezvU4" as="fetch" crossorigin="">
+    <link rel="preload" href="./assets/maps/caravan_card.webp?v=3qDnyGNC" as="image">
+    <link rel="preload" href="./assets/maps/drydock.json?v=FZUGSIzT" as="fetch" crossorigin="">
+    <link rel="preload" href="./assets/maps/drydock_card.webp?v=uYJRZPTT" as="image">
+    <link rel="preload" href="./assets/maps/frostworks.json?v=bhiTB4UA" as="fetch" crossorigin="">
+    <link rel="preload" href="./assets/maps/frostworks_card.webp?v=EiKW_SVT" as="image">
+    <link rel="preload" href="./assets/maps/lantern.json?v=q6xrCUHL" as="fetch" crossorigin="">
+    <link rel="preload" href="./assets/maps/lantern_card.webp?v=WQvhElcg" as="image">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-B0nzUxXX.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-BpSsceSe.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-u66kcbxh.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-CZ8pSdlz.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-BZGTm9Wz.js" crossorigin="">
   </head>
   <body>
     <div id="game"></div>
@@ -124,10 +138,11 @@
           </div>
           <p id="mode-text"></p>
         </div>
-        <div class="choice"><h3>Map</h3><div class="map-cards" id="map-cards" role="radiogroup" aria-label="Map"></div></div>
+        <div id="ladder" hidden></div>
+        <div class="choice" id="map-choice"><h3>Map</h3><div class="map-cards" id="map-cards" role="radiogroup" aria-label="Map"></div></div>
         <div class="choice-row">
           <div class="choice" id="side-choice"><h3>Your side</h3><div class="segments" id="pick-side"></div></div>
-          <div class="choice"><h3>Bots</h3><div class="segments" id="pick-bots"></div><p id="bots-text">Your opponents get better or worse with you</p></div>
+          <div class="choice" id="bots-choice"><h3>Bots</h3><div class="segments" id="pick-bots"></div><p id="bots-text">Your opponents get better or worse with you</p></div>
         </div>
         <div class="go"><button class="ui primary big" id="play-offline">Play</button><div><p id="play-note"></p><button class="ui to-range" id="range-first">Practice range first</button></div></div>
         <button id="daily-strip"></button>
