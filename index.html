@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-BoD8R5wh.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-0-wo6WYo.css">
+    <script type="module" crossorigin src="./assets/index-DR2JTA0k.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DpkjWDrc.css">
   </head>
   <body>
     <div id="game"></div>
@@ -78,6 +78,8 @@
       <div id="menu" class="panel" hidden>
         <h2 id="menu-title">Menu</h2>
         <button class="ui primary" id="resume">Resume</button>
+        <button class="ui" id="invite" hidden>Invite a friend</button>
+        <div class="invite-box" id="invite-box" hidden></div>
         <button class="ui" id="open-settings">Settings</button>
         <button class="ui fullscreen">Full screen</button>
         <button class="ui" id="leave">Leave match</button>
@@ -143,7 +145,12 @@
           <div class="choice" id="online-bots" hidden><h3>Bots</h3><div class="segments" id="pick-online-bots"></div></div>
         </div>
         <div id="menu-status" role="status"></div>
-        <div class="go"><button class="ui primary big" id="play-online">Join match</button><p id="online-note"></p></div>
+        <div class="go"><button class="ui primary big" id="play-online">Join match</button><div><p id="online-note"></p><button class="ui" id="invite-online">Invite a friend</button><div class="invite-box" id="invite-online-box" hidden></div></div></div>
+      </section>
+
+      <section class="menu-page" id="page-invited" hidden>
+        <div><h2>A friend invites you to play</h2><p>What should the others call you? Then you are in the match, in your friend's team if there is room.</p></div>
+        <form id="invited-form"><input id="invited-name" maxlength="16" spellcheck="false" autocomplete="off" placeholder="Your name" aria-label="Your name" /><button class="ui primary big">Play</button></form>
       </section>
 
       <section class="menu-page" id="page-career" hidden></section>
