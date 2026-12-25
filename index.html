@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-Ck2eR4TO.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-YboKgXdL.css">
+    <script type="module" crossorigin src="./assets/index-ohdUXoxw.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Pb7smWuT.css">
   </head>
   <body>
     <div id="game"></div>
@@ -74,6 +74,7 @@
       <div id="commands" class="panel" hidden></div>
       <div id="scoreboard" hidden></div>
       <div id="result" class="panel" hidden></div>
+      <div id="daily-result" class="panel" hidden></div>
       <div id="buy" class="panel" hidden></div>
       <div id="menu" class="panel" hidden>
         <h2 id="menu-title">Menu</h2>
@@ -83,6 +84,7 @@
         <button class="ui" id="open-settings">Settings</button>
         <button class="ui fullscreen">Full screen</button>
         <button class="ui" id="leave">Leave match</button>
+        <small id="leave-note" hidden></small>
       </div>
       <div id="rotate">Turn your phone sideways to play</div>
     </div>
@@ -94,9 +96,10 @@
         <p class="tagline">Top-down tactical shooter</p>
         <nav>
           <button data-page="practice">Play vs bots</button>
+          <button data-page="daily">Challenge<span> of the day</span><em id="daily-tag"></em></button>
           <button class="to-range">Practice range</button>
           <button data-page="online">Play online</button>
-          <button data-page="career">Career</button>
+          <button data-page="career">Career<em id="career-tag"></em></button>
           <button data-page="help">How to play</button>
           <button id="menu-settings">Settings</button>
           <button class="fullscreen">Full screen</button>
@@ -106,6 +109,7 @@
           <div id="player-badge"></div>
           <label class="name"><span>Your name</span><input id="nickname" maxlength="16" spellcheck="false" autocomplete="off" /></label>
           <div id="player-rank"></div>
+          <div id="player-next"></div>
         </div>
       </div>
 
@@ -123,7 +127,10 @@
           <div class="choice"><h3>Bots</h3><div class="segments" id="pick-bots"></div><p id="bots-text">Your opponents get better or worse with you</p></div>
         </div>
         <div class="go"><button class="ui primary big" id="play-offline">Play</button><div><p id="play-note"></p><button class="ui to-range" id="range-first">Practice range first</button></div></div>
+        <button id="daily-strip"></button>
       </section>
+
+      <section class="menu-page" id="page-daily" hidden></section>
 
       <section class="menu-page" id="page-online" hidden>
         <div>
