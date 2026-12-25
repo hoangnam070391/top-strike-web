@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-ohdUXoxw.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Pb7smWuT.css">
+    <script type="module" crossorigin src="./assets/index-DHIHTcP6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CS0VCyLL.css">
   </head>
   <body>
     <div id="game"></div>
@@ -79,10 +79,12 @@
       <div id="menu" class="panel" hidden>
         <h2 id="menu-title">Menu</h2>
         <button class="ui primary" id="resume">Resume</button>
+        <p id="menu-room" hidden></p>
         <button class="ui" id="invite" hidden>Invite a friend</button>
         <div class="invite-box" id="invite-box" hidden></div>
         <button class="ui" id="open-settings">Settings</button>
         <button class="ui fullscreen">Full screen</button>
+        <button class="ui" id="to-room" hidden>End match, back to room</button>
         <button class="ui" id="leave">Leave match</button>
         <small id="leave-note" hidden></small>
       </div>
@@ -134,9 +136,15 @@
 
       <section class="menu-page" id="page-online" hidden>
         <div>
-          <div class="online-head"><h2>Play with friends</h2><label class="field">Server <input id="server" spellcheck="false" autocomplete="off" /></label></div>
-          <div id="online-now" role="status"></div>
+          <div class="online-head"><h2>Play online</h2><label class="field">Server <input id="server" spellcheck="false" autocomplete="off" /></label></div>
+          <div id="online-rooms">
+            <div><b>Private room</b><small id="rooms-note"></small></div>
+            <button class="ui" id="make-room">Create a room</button>
+            <form id="room-form"><input id="room-field" spellcheck="false" autocomplete="off" autocapitalize="characters" placeholder="Room code" aria-label="Room code" /><button class="ui">Join</button></form>
+          </div>
         </div>
+        <div id="menu-status" role="status"></div>
+        <div id="online-now" role="status"></div>
         <div id="online-choices" hidden>
           <div>
             <div class="choice-row">
@@ -151,12 +159,36 @@
           <div class="choice" id="online-side"><h3>Your side</h3><div class="segments" id="pick-online-side"></div></div>
           <div class="choice" id="online-bots" hidden><h3>Bots</h3><div class="segments" id="pick-online-bots"></div></div>
         </div>
-        <div id="menu-status" role="status"></div>
         <div class="go"><button class="ui primary big" id="play-online">Join match</button><div><p id="online-note"></p><button class="ui" id="invite-online">Invite a friend</button><div class="invite-box" id="invite-online-box" hidden></div></div></div>
       </section>
 
+      <section class="menu-page" id="page-room" hidden>
+        <div class="room-head"><h2 id="room-title"></h2><button class="ui" id="room-leave">Leave the room</button></div>
+        <div class="room">
+          <div class="room-play">
+            <div id="room-plan" hidden></div>
+            <div id="room-choices">
+              <div>
+                <div class="choice"><h3>Mode</h3><div class="segments" id="pick-room-mode"></div></div>
+                <p id="room-mode-text"></p>
+              </div>
+              <div class="choice"><h3>Map</h3><div class="map-cards" id="room-map-cards" role="radiogroup" aria-label="Map"></div></div>
+              <div class="choice-row">
+                <div class="choice"><h3>Bots</h3><div class="segments" id="pick-room-bots"></div></div>
+                <div class="choice" id="room-length"><h3>Match</h3><div class="segments" id="pick-room-length"></div></div>
+              </div>
+            </div>
+            <div class="go"><button class="ui primary big" id="room-start">Start match</button><p id="room-note"></p></div>
+          </div>
+          <div class="room-who">
+            <div class="code"><h3>Room code</h3><b id="room-code"></b><button class="ui" id="room-invite">Copy the link for friends</button><div class="invite-box" id="room-invite-box" hidden></div></div>
+            <div id="room-people"></div>
+          </div>
+        </div>
+      </section>
+
       <section class="menu-page" id="page-invited" hidden>
-        <div><h2>A friend invites you to play</h2><p>What should the others call you? Then you are in the match, in your friend's team if there is room.</p></div>
+        <div><h2>A friend invites you to play</h2><p>What should the others call you? Then you play together, in your friend's team if there is a place.</p></div>
         <form id="invited-form"><input id="invited-name" maxlength="16" spellcheck="false" autocomplete="off" placeholder="Your name" aria-label="Your name" /><button class="ui primary big">Play</button></form>
       </section>
 
