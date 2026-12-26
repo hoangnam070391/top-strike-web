@@ -1190,5 +1190,14 @@
 "Tap Share, then \"Add to Home Screen\"": "Ketuk Bagikan, lalu \"Tambah ke Layar Utama\"",
 "Into a file": "Ke file",
 "From a file": "Dari file",
-"Keep a copy": "Simpan salinan"
+"Keep a copy": "Simpan salinan",
+"Enter the {0}": "Ikuti: {0}",
+"The {0} is open now": "{0} sudah terbuka",
+"Local Cup won": "Juara Piala Lokal",
+"City Cup won": "Juara Piala Kota",
+"National Cup won": "Juara Piala Nasional",
+"World Cup won": "Juara Piala Dunia",
+"Cup of the Week won": "Juara piala minggu ini",
+"This ends the {0}, where you are in the {1}": "Ini mengakhiri {0}. Kamu sudah sampai {1}",
+"Next: {0} in the {1}. {2}": "Berikutnya: {0}, {1}. {2}"
 }

@@ -1190,5 +1190,14 @@
 "Tap Share, then \"Add to Home Screen\"": "공유를 누른 뒤 \"홈 화면에 추가\"",
 "Into a file": "파일로 저장",
 "From a file": "파일에서 열기",
-"Keep a copy": "사본 보관"
+"Keep a copy": "사본 보관",
+"Enter the {0}": "{0} 참가",
+"The {0} is open now": "{0} 참가 가능",
+"Local Cup won": "지역 컵 우승",
+"City Cup won": "도시 컵 우승",
+"National Cup won": "전국 컵 우승",
+"World Cup won": "월드컵 우승",
+"Cup of the Week won": "주간 컵 우승",
+"This ends the {0}, where you are in the {1}": "{0}(현재 {1})이(가) 끝납니다",
+"Next: {0} in the {1}. {2}": "다음: {0}, {1}. {2}"
 }

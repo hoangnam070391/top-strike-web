@@ -1190,5 +1190,14 @@
 "Tap Share, then \"Add to Home Screen\"": "Нажмите «Поделиться», затем «На экран „Домой“»",
 "Into a file": "В файл",
 "From a file": "Из файла",
-"Keep a copy": "Сохранить копию"
+"Keep a copy": "Сохранить копию",
+"Enter the {0}": "Участвовать: {0}",
+"The {0} is open now": "Теперь открыт: {0}",
+"Local Cup won": "Местный кубок выигран",
+"City Cup won": "Кубок города выигран",
+"National Cup won": "Кубок страны выигран",
+"World Cup won": "Кубок мира выигран",
+"Cup of the Week won": "Кубок недели выигран",
+"This ends the {0}, where you are in the {1}": "Это завершит: {0}. Вы дошли до стадии: {1}",
+"Next: {0} in the {1}. {2}": "Дальше: {0}, {1}. {2}"
 }

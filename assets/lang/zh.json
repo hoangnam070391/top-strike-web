@@ -1190,5 +1190,14 @@
 "Tap Share, then \"Add to Home Screen\"": "点按“共享”，然后“添加到主屏幕”",
 "Into a file": "存为文件",
 "From a file": "从文件载入",
-"Keep a copy": "保留副本"
+"Keep a copy": "保留副本",
+"Enter the {0}": "参加{0}",
+"The {0} is open now": "{0}现已开放",
+"Local Cup won": "地方杯夺冠",
+"City Cup won": "城市杯夺冠",
+"National Cup won": "全国杯夺冠",
+"World Cup won": "世界杯夺冠",
+"Cup of the Week won": "每周杯夺冠",
+"This ends the {0}, where you are in the {1}": "这会结束{0}，你已打到{1}",
+"Next: {0} in the {1}. {2}": "接下来：{0}，{1}。{2}"
 }

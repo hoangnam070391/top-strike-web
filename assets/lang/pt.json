@@ -1190,5 +1190,14 @@
 "Tap Share, then \"Add to Home Screen\"": "Toque em Compartilhar, depois \"Adicionar à Tela de Início\"",
 "Into a file": "Para um arquivo",
 "From a file": "De um arquivo",
-"Keep a copy": "Guardar uma cópia"
+"Keep a copy": "Guardar uma cópia",
+"Enter the {0}": "Entrar: {0}",
+"The {0} is open now": "Já está aberta: {0}",
+"Local Cup won": "Copa Local vencida",
+"City Cup won": "Copa da Cidade vencida",
+"National Cup won": "Copa Nacional vencida",
+"World Cup won": "Copa do Mundo vencida",
+"Cup of the Week won": "Copa da semana vencida",
+"This ends the {0}, where you are in the {1}": "Isto encerra: {0}. Você estava em: {1}",
+"Next: {0} in the {1}. {2}": "A seguir: {0}, {1}. {2}"
 }

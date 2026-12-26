@@ -1190,5 +1190,14 @@
 "Tap Share, then \"Add to Home Screen\"": "共有をタップして「ホーム画面に追加」",
 "Into a file": "ファイルへ",
 "From a file": "ファイルから",
-"Keep a copy": "コピーを残す"
+"Keep a copy": "コピーを残す",
+"Enter the {0}": "{0}に参加",
+"The {0} is open now": "{0}に参加できるようになりました",
+"Local Cup won": "ローカルカップ優勝",
+"City Cup won": "シティカップ優勝",
+"National Cup won": "ナショナルカップ優勝",
+"World Cup won": "ワールドカップ優勝",
+"Cup of the Week won": "今週のカップ優勝",
+"This ends the {0}, where you are in the {1}": "{0}（{1}まで進行中）は終了します",
+"Next: {0} in the {1}. {2}": "次は{1}、相手は{0}。{2}"
 }
