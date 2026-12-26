@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-DPtmd37t.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-v9paRQkJ.css">
+    <script type="module" crossorigin src="./assets/index-Dveo1gk0.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CSHqtdw0.css">
     <link rel="preload" href="./assets/ui/menu_background.webp" as="image">
     <link rel="preload" href="./assets/maps/caravan.json?v=pwkuQ4Cz" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/caravan_card.webp?v=LAX6Xnkj" as="image">
@@ -15,11 +15,11 @@
     <link rel="preload" href="./assets/maps/frostworks_card.webp?v=mw7Lch6o" as="image">
     <link rel="preload" href="./assets/maps/lantern.json?v=rlwBrg0w" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/lantern_card.webp?v=cCWYr3WL" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-Dl8XLKSs.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-DNmAjV1l.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-Bu08iEsv.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-DRwPvdsq.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-DZ2G8vJd.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-BpBCVxeM.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-F7cP8JaK.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-Cagh-c4B.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-DSYcZWbK.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-CXT-XJQD.js" crossorigin="">
   </head>
   <body>
     <div id="game"></div>
@@ -77,6 +77,7 @@
         <div id="ammo-box"><div id="ammo"></div><div id="mag"><i></i></div></div>
       </div>
       <div id="prompt" hidden></div>
+      <div id="first-keys" hidden></div>
       <div id="my-kill" role="status" hidden></div>
       <div id="my-flash" role="status" hidden></div>
       <div id="action-bar" hidden><div id="action-fill"></div><span id="action-label"></span></div>
@@ -106,11 +107,13 @@
         <button class="ui" id="leave">Leave match</button>
         <small id="leave-note" hidden></small>
       </div>
+      <div id="toast" role="status" hidden></div>
       <div id="rotate">Turn your phone sideways to play</div>
     </div>
 
     <div id="main-menu">
       <div class="shade"></div>
+      <label id="tongue" translate="no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><select id="language" aria-label="Language"></select></label>
       <div class="menu-rail">
         <h1>TOP<span>STRIKE</span></h1>
         <p class="tagline">Top-down tactical shooter</p>
@@ -151,7 +154,7 @@
             </div>
           </div>
         </div>
-        <div class="go"><button class="ui primary big" id="play-offline">Play</button><div><p id="play-note"></p><button class="ui to-range" id="range-first">Practice range first</button></div></div>
+        <div class="go"><button class="ui primary big" id="play-offline">Play</button><p id="play-note"></p></div>
         <div class="strips"><button id="cup-strip"></button><button id="daily-strip"></button></div>
       </section>
 
