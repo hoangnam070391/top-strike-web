@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-7EcvqIj6.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CQwMtFpu.css">
+    <script type="module" crossorigin src="./assets/index-DPtmd37t.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-v9paRQkJ.css">
     <link rel="preload" href="./assets/ui/menu_background.webp" as="image">
     <link rel="preload" href="./assets/maps/caravan.json?v=pwkuQ4Cz" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/caravan_card.webp?v=LAX6Xnkj" as="image">
@@ -15,11 +15,11 @@
     <link rel="preload" href="./assets/maps/frostworks_card.webp?v=mw7Lch6o" as="image">
     <link rel="preload" href="./assets/maps/lantern.json?v=rlwBrg0w" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/lantern_card.webp?v=cCWYr3WL" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-BaAYX5gV.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-CXPc-Ez2.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-B7-u9F1x.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-DzWxfOTb.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-OYK04l0N.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-Dl8XLKSs.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-DNmAjV1l.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-Bu08iEsv.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-DRwPvdsq.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-DZ2G8vJd.js" crossorigin="">
   </head>
   <body>
     <div id="game"></div>
@@ -116,6 +116,7 @@
         <p class="tagline">Top-down tactical shooter</p>
         <nav>
           <button data-page="practice">Play vs bots</button>
+          <button data-page="cup">Tournament<em id="cup-tag"></em></button>
           <button data-page="daily">Challenge<span> of the day</span><em id="daily-tag"></em></button>
           <button class="to-range">Practice range</button>
           <button data-page="online">Play online</button>
@@ -135,23 +136,26 @@
       </div>
 
       <section class="menu-page" id="page-practice">
-        <div>
-          <div class="choice-row">
-            <div class="choice"><h3>Mode</h3><div class="segments" id="pick-mode"></div></div>
-            <div class="choice" id="length-choice"><h3>Match</h3><div class="segments" id="pick-length"></div></div>
+        <div class="choice"><h3>Mode</h3><div class="segments mode-cards" id="pick-mode"></div><p id="mode-text"></p></div>
+        <div class="one-place">
+          <div id="ladder"></div>
+          <div id="match-choices">
+            <div class="choice"><h3>Map</h3><div class="map-cards" id="map-cards" role="radiogroup" aria-label="Map"></div></div>
+            <div>
+              <div class="choice-row">
+                <div class="choice"><h3>Bots</h3><div class="segments" id="pick-bots"></div></div>
+                <div class="choice" id="side-choice"><h3>Your side</h3><div class="segments" id="pick-side"></div></div>
+                <div class="choice" id="length-choice"><h3>First to</h3><div class="segments" id="pick-length"></div></div>
+              </div>
+              <p id="bots-text"></p>
+            </div>
           </div>
-          <p id="mode-text"></p>
-        </div>
-        <div id="ladder" hidden></div>
-        <div class="choice" id="map-choice"><h3>Map</h3><div class="map-cards" id="map-cards" role="radiogroup" aria-label="Map"></div></div>
-        <div class="choice-row">
-          <div class="choice" id="side-choice"><h3>Your side</h3><div class="segments" id="pick-side"></div></div>
-          <div class="choice" id="bots-choice"><h3>Bots</h3><div class="segments" id="pick-bots"></div><p id="bots-text">Your opponents get better or worse with you</p></div>
         </div>
         <div class="go"><button class="ui primary big" id="play-offline">Play</button><div><p id="play-note"></p><button class="ui to-range" id="range-first">Practice range first</button></div></div>
-        <button id="daily-strip"></button>
+        <div class="strips"><button id="cup-strip"></button><button id="daily-strip"></button></div>
       </section>
 
+      <section class="menu-page" id="page-cup" hidden></section>
       <section class="menu-page" id="page-daily" hidden></section>
 
       <section class="menu-page" id="page-online" hidden>
@@ -166,18 +170,13 @@
         <div id="menu-status" role="status"></div>
         <div id="online-now" role="status"></div>
         <div id="online-choices" hidden>
-          <div>
-            <div class="choice-row">
-              <div class="choice"><h3>Mode</h3><div class="segments" id="pick-online-mode"></div></div>
-              <div class="choice" id="online-length"><h3>Match</h3><div class="segments" id="pick-online-length"></div></div>
-            </div>
-            <p id="online-mode-text"></p>
-          </div>
+          <div class="choice"><h3>Mode</h3><div class="segments mode-cards" id="pick-online-mode"></div><p id="online-mode-text"></p></div>
           <div class="choice"><h3>Map</h3><div class="map-cards" id="online-map-cards" role="radiogroup" aria-label="Map"></div></div>
         </div>
         <div class="choice-row">
-          <div class="choice" id="online-side"><h3>Your side</h3><div class="segments" id="pick-online-side"></div></div>
           <div class="choice" id="online-bots" hidden><h3>Bots</h3><div class="segments" id="pick-online-bots"></div></div>
+          <div class="choice" id="online-side"><h3>Your side</h3><div class="segments" id="pick-online-side"></div></div>
+          <div class="choice" id="online-length"><h3>First to</h3><div class="segments" id="pick-online-length"></div></div>
         </div>
         <div class="go"><button class="ui primary big" id="play-online">Join match</button><div><p id="online-note"></p><button class="ui" id="invite-online">Invite a friend</button><div class="invite-box" id="invite-online-box" hidden></div></div></div>
       </section>
