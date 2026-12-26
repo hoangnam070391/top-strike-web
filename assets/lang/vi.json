@@ -877,7 +877,7 @@
 "{0} takes it in hand": "{0} để cầm lên",
 "go to the gold ring": "đến vòng vàng",
 "run to the gold ring": "chạy đến vòng vàng",
-"bounce it off the wagon into the red ring": "ném dội vào toa xe cho rơi vào vòng đỏ",
+"throw it over the wagon into the red ring": "ném qua toa xe cho rơi vào vòng đỏ",
 "throw it into the red ring": "ném vào vòng đỏ",
 "{0} hit": "{0} lần trúng",
 "Tap it": "Chạm vào",
@@ -1087,5 +1087,7 @@
 "Public match.": "Trận công cộng.",
 "Won: {0} kills, {1} deaths": "Thắng: hạ {0}, chết {1}",
 "Lost: {0} kills, {1} deaths": "Thua: hạ {0}, chết {1}",
-"{0} weapons, one kill each. The last one is the knife": "{0} vũ khí, mỗi khẩu một mạng. Cuối cùng là dao"
+"{0} weapons, one kill each. The last one is the knife": "{0} vũ khí, mỗi khẩu một mạng. Cuối cùng là dao",
+"Quit": "Thoát",
+"There is a new version of the game. Update it to play online.": "Game đã có bản mới. Cập nhật để chơi online."
 }

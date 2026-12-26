@@ -877,7 +877,7 @@
 "{0} takes it in hand": "{0} untuk memegangnya",
 "go to the gold ring": "Pergi ke cincin emas",
 "run to the gold ring": "lari ke cincin emas",
-"bounce it off the wagon into the red ring": "pantulkan dari gerbong ke cincin merah",
+"throw it over the wagon into the red ring": "lempar melewati gerbong ke lingkaran merah",
 "throw it into the red ring": "lempar ke cincin merah",
 "{0} hit": "{0} kena",
 "Tap it": "Ketuk itu",
@@ -1087,5 +1087,7 @@
 "Public match.": "Pertandingan publik.",
 "Won: {0} kills, {1} deaths": "Menang: {0} kill, {1} mati",
 "Lost: {0} kills, {1} deaths": "Kalah: {0} kill, {1} mati",
-"{0} weapons, one kill each. The last one is the knife": "{0} senjata, satu kill tiap senjata. Terakhir pisau"
+"{0} weapons, one kill each. The last one is the knife": "{0} senjata, satu kill tiap senjata. Terakhir pisau",
+"Quit": "Keluar",
+"There is a new version of the game. Update it to play online.": "Ada versi baru game ini. Perbarui untuk bermain online."
 }

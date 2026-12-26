@@ -877,7 +877,7 @@
 "{0} takes it in hand": "{0} — взять в руку",
 "go to the gold ring": "Идите к золотому кольцу",
 "run to the gold ring": "бегите к золотому кольцу",
-"bounce it off the wagon into the red ring": "отскоком от вагона в красное кольцо",
+"throw it over the wagon into the red ring": "бросьте через вагон в красный круг",
 "throw it into the red ring": "бросьте в красное кольцо",
 "{0} hit": "попаданий: {0}",
 "Tap it": "Коснитесь её",
@@ -1087,5 +1087,7 @@
 "Public match.": "Открытый матч.",
 "Won: {0} kills, {1} deaths": "Победа: убийств {0}, смертей {1}",
 "Lost: {0} kills, {1} deaths": "Поражение: убийств {0}, смертей {1}",
-"{0} weapons, one kill each. The last one is the knife": "Оружия: {0}, по одному убийству. Последнее — нож"
+"{0} weapons, one kill each. The last one is the knife": "Оружия: {0}, по одному убийству. Последнее — нож",
+"Quit": "Выход",
+"There is a new version of the game. Update it to play online.": "Вышла новая версия игры. Обновите её, чтобы играть по сети."
 }

@@ -877,7 +877,7 @@
 "{0} takes it in hand": "{0} pour la prendre en main",
 "go to the gold ring": "Allez à l'anneau doré",
 "run to the gold ring": "courez à l'anneau doré",
-"bounce it off the wagon into the red ring": "faites-la rebondir sur le wagon dans l'anneau rouge",
+"throw it over the wagon into the red ring": "lance-la par-dessus le wagon dans le cercle rouge",
 "throw it into the red ring": "lancez-la dans l'anneau rouge",
 "{0} hit": "{0} touche",
 "Tap it": "Touchez-la",
@@ -1087,5 +1087,7 @@
 "Public match.": "Match public.",
 "Won: {0} kills, {1} deaths": "Gagné : {0} kills, {1} morts",
 "Lost: {0} kills, {1} deaths": "Perdu : {0} kills, {1} morts",
-"{0} weapons, one kill each. The last one is the knife": "{0} armes, un kill chacune. La dernière est le couteau"
+"{0} weapons, one kill each. The last one is the knife": "{0} armes, un kill chacune. La dernière est le couteau",
+"Quit": "Quitter",
+"There is a new version of the game. Update it to play online.": "Une nouvelle version du jeu est disponible. Mettez-le à jour pour jouer en ligne."
 }

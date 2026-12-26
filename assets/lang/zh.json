@@ -877,7 +877,7 @@
 "{0} takes it in hand": "按 {0} 拿出来",
 "go to the gold ring": "走到金圈",
 "run to the gold ring": "跑到金圈",
-"bounce it off the wagon into the red ring": "从货车上弹进红圈",
+"throw it over the wagon into the red ring": "越过车厢，扔进红圈",
 "throw it into the red ring": "扔进红圈",
 "{0} hit": "{0} 次命中",
 "Tap it": "点击它",
@@ -1087,5 +1087,7 @@
 "Public match.": "公开比赛。",
 "Won: {0} kills, {1} deaths": "胜：{0} 杀 {1} 死",
 "Lost: {0} kills, {1} deaths": "负：{0} 杀 {1} 死",
-"{0} weapons, one kill each. The last one is the knife": "{0} 把武器，每把一杀，最后是刀"
+"{0} weapons, one kill each. The last one is the knife": "{0} 把武器，每把一杀，最后是刀",
+"Quit": "退出",
+"There is a new version of the game. Update it to play online.": "游戏有新版本，请更新后再联机。"
 }

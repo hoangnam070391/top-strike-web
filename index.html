@@ -3,23 +3,24 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <link rel="icon" href="icon.png" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-Dveo1gk0.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CSHqtdw0.css">
+    <script type="module" crossorigin src="./assets/index-DV8Qj8l9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-tTN9EFjs.css">
     <link rel="preload" href="./assets/ui/menu_background.webp" as="image">
-    <link rel="preload" href="./assets/maps/caravan.json?v=pwkuQ4Cz" as="fetch" crossorigin="">
-    <link rel="preload" href="./assets/maps/caravan_card.webp?v=LAX6Xnkj" as="image">
-    <link rel="preload" href="./assets/maps/drydock.json?v=Yf1sjMbu" as="fetch" crossorigin="">
-    <link rel="preload" href="./assets/maps/drydock_card.webp?v=a1ITe1FG" as="image">
-    <link rel="preload" href="./assets/maps/frostworks.json?v=x-kGZGNc" as="fetch" crossorigin="">
-    <link rel="preload" href="./assets/maps/frostworks_card.webp?v=mw7Lch6o" as="image">
-    <link rel="preload" href="./assets/maps/lantern.json?v=rlwBrg0w" as="fetch" crossorigin="">
-    <link rel="preload" href="./assets/maps/lantern_card.webp?v=cCWYr3WL" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-BpBCVxeM.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-F7cP8JaK.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-Cagh-c4B.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-DSYcZWbK.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-CXT-XJQD.js" crossorigin="">
+    <link rel="preload" href="./assets/maps/caravan.json?v=4qL8M1ZY" as="fetch" crossorigin="">
+    <link rel="preload" href="./assets/maps/caravan_card.webp?v=8F-Z2Vc-" as="image">
+    <link rel="preload" href="./assets/maps/drydock.json?v=N6W2Kf0b" as="fetch" crossorigin="">
+    <link rel="preload" href="./assets/maps/drydock_card.webp?v=Lnd0lFsg" as="image">
+    <link rel="preload" href="./assets/maps/frostworks.json?v=N3eZOhPm" as="fetch" crossorigin="">
+    <link rel="preload" href="./assets/maps/frostworks_card.webp?v=BTjYaLzs" as="image">
+    <link rel="preload" href="./assets/maps/lantern.json?v=k0KkEmrB" as="fetch" crossorigin="">
+    <link rel="preload" href="./assets/maps/lantern_card.webp?v=RDLIYpi0" as="image">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-Vor7GbPh.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-D28KYFtI.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-DSGfitli.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-HbwPPVbr.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-B_skS8Qn.js" crossorigin="">
   </head>
   <body>
     <div id="game"></div>
@@ -105,6 +106,7 @@
         <button class="ui fullscreen">Full screen</button>
         <button class="ui" id="to-room" hidden>End match, back to room</button>
         <button class="ui" id="leave">Leave match</button>
+        <button class="ui quit" hidden>Quit</button>
         <small id="leave-note" hidden></small>
       </div>
       <div id="toast" role="status" hidden></div>
@@ -113,7 +115,7 @@
 
     <div id="main-menu">
       <div class="shade"></div>
-      <label id="tongue" translate="no"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 0 0 0-18M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><select id="language" aria-label="Language"></select></label>
+      <button id="language" class="ui" aria-label="Language"></button>
       <div class="menu-rail">
         <h1>TOP<span>STRIKE</span></h1>
         <p class="tagline">Top-down tactical shooter</p>
@@ -127,6 +129,7 @@
           <button data-page="help">How to play</button>
           <button id="menu-settings">Settings</button>
           <button class="fullscreen">Full screen</button>
+          <button class="quit" hidden>Quit</button>
         </nav>
         <button id="in-room" data-page="online" hidden><b>You are in a room</b>Playing alone leaves it. Back to the room</button>
         <div id="today"></div>

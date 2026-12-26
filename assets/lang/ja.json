@@ -877,7 +877,7 @@
 "{0} takes it in hand": "{0} で手に持つ",
 "go to the gold ring": "金の輪へ行こう",
 "run to the gold ring": "金の輪へ走ろう",
-"bounce it off the wagon into the red ring": "貨車に跳ね返して赤い輪へ",
+"throw it over the wagon into the red ring": "貨車を越えて赤い輪に投げる",
 "throw it into the red ring": "赤い輪へ投げよう",
 "{0} hit": "{0}発命中",
 "Tap it": "タップしよう",
@@ -1087,5 +1087,7 @@
 "Public match.": "公開マッチ。",
 "Won: {0} kills, {1} deaths": "勝ち：{0}キル、{1}デス",
 "Lost: {0} kills, {1} deaths": "負け：{0}キル、{1}デス",
-"{0} weapons, one kill each. The last one is the knife": "武器は{0}種類、各1キル。最後はナイフ"
+"{0} weapons, one kill each. The last one is the knife": "武器は{0}種類、各1キル。最後はナイフ",
+"Quit": "終了",
+"There is a new version of the game. Update it to play online.": "新しいバージョンがあります。オンラインで遊ぶには更新してください。"
 }

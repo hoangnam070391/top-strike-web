@@ -877,7 +877,7 @@
 "{0} takes it in hand": "{0} 눌러 손에 들기",
 "go to the gold ring": "금색 고리로 가세요",
 "run to the gold ring": "금색 고리로 달려가세요",
-"bounce it off the wagon into the red ring": "화차에 튕겨 빨간 고리 안으로",
+"throw it over the wagon into the red ring": "화차 너머 빨간 원 안으로 던지세요",
 "throw it into the red ring": "빨간 고리 안으로 던지세요",
 "{0} hit": "{0}발 명중",
 "Tap it": "탭하세요",
@@ -1087,5 +1087,7 @@
 "Public match.": "공개 경기.",
 "Won: {0} kills, {1} deaths": "승리: {0}킬, {1}데스",
 "Lost: {0} kills, {1} deaths": "패배: {0}킬, {1}데스",
-"{0} weapons, one kill each. The last one is the knife": "무기 {0}개, 각각 1킬. 마지막은 칼"
+"{0} weapons, one kill each. The last one is the knife": "무기 {0}개, 각각 1킬. 마지막은 칼",
+"Quit": "종료",
+"There is a new version of the game. Update it to play online.": "새 버전이 있습니다. 온라인으로 플레이하려면 업데이트하세요."
 }
