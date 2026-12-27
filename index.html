@@ -11,22 +11,28 @@
     <link rel="apple-touch-icon" href="icon-full.png" />
     <link rel="manifest" href="app.webmanifest" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-DvFEvPeK.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Dt34rUvB.css">
+    <script type="module" crossorigin src="./assets/index-CqktXQac.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C7FJCx3H.css">
     <link rel="preload" href="./assets/ui/menu_background.webp" as="image">
+    <link rel="preload" href="./assets/maps/banyan.json?v=xO7bw9eI" as="fetch" crossorigin="">
+    <link rel="preload" href="./assets/maps/banyan_card.webp?v=znor1cx2" as="image">
     <link rel="preload" href="./assets/maps/caravan.json?v=XCLwGBEW" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/caravan_card.webp?v=8F-Z2Vc-" as="image">
+    <link rel="preload" href="./assets/maps/depot.json?v=SsJb7rfa" as="fetch" crossorigin="">
+    <link rel="preload" href="./assets/maps/depot_card.webp?v=SS9cvHBM" as="image">
     <link rel="preload" href="./assets/maps/drydock.json?v=N6W2Kf0b" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/drydock_card.webp?v=Lnd0lFsg" as="image">
     <link rel="preload" href="./assets/maps/frostworks.json?v=N3eZOhPm" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/frostworks_card.webp?v=BTjYaLzs" as="image">
     <link rel="preload" href="./assets/maps/lantern.json?v=_6He-g_c" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/lantern_card.webp?v=RDLIYpi0" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-dVMAqWEa.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-BJNLmGQK.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-YgqCXLgb.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-DbtCKGL0.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-DcHn0hgw.js" crossorigin="">
+    <link rel="preload" href="./assets/maps/oasis.json?v=IcyF4QME" as="fetch" crossorigin="">
+    <link rel="preload" href="./assets/maps/oasis_card.webp?v=GVW1TtsS" as="image">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-Bxj3w8D5.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-BZ9v0azP.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-DutRvTEE.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-B3h6DpjB.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-BC2WomkA.js" crossorigin="">
   </head>
   <body>
     <div id="game"></div>
@@ -113,6 +119,7 @@
         <button class="ui" id="invite" hidden>Invite a friend</button>
         <div class="invite-box" id="invite-box" hidden></div>
         <button class="ui" id="open-settings">Settings</button>
+        <button class="ui" id="open-feedback" hidden>Feedback</button>
         <button class="ui fullscreen">Full screen</button>
         <button class="ui" id="to-room" hidden>End match, back to room</button>
         <button class="ui" id="leave">Leave match</button>
@@ -127,12 +134,13 @@
 
     <div id="main-menu">
       <div class="shade"></div>
-      <button id="language" class="ui" aria-label="Language"></button>
+      <div class="corner"><button id="menu-feedback" class="ui" hidden>Feedback</button><button id="language" class="ui" aria-label="Language"></button></div>
       <div class="menu-rail">
         <h1>TOP<span>STRIKE</span></h1>
         <p class="tagline">Top-down tactical shooter</p>
         <nav>
           <button data-page="practice">Play vs bots</button>
+          <button data-page="campaign">Campaign<em id="campaign-tag"></em></button>
           <button data-page="cup">Tournament<em id="cup-tag"></em></button>
           <button data-page="daily">Challenge<span> of the day</span><em id="daily-tag"></em></button>
           <button class="to-range">Practice range</button>
@@ -172,9 +180,10 @@
           </div>
         </div>
         <div class="go"><button class="ui primary big" id="play-offline">Play</button><p id="play-note"></p></div>
-        <div class="strips"><button id="cup-strip"></button><button id="daily-strip"></button></div>
+        <div class="strips"><button id="campaign-strip"></button><button id="cup-strip"></button><button id="daily-strip"></button></div>
       </section>
 
+      <section class="menu-page" id="page-campaign" hidden></section>
       <section class="menu-page" id="page-cup" hidden></section>
       <section class="menu-page" id="page-daily" hidden></section>
 
@@ -250,6 +259,6 @@
     </div>
 
     <div id="loading"><div><h1>TOP<span>STRIKE</span></h1><i><u></u></i><p id="loading-text">Loading</p></div></div>
-    <script type="application/json" id="code-files">["assets/index-DvFEvPeK.js","assets/BitmapFont-PTOQAeXc.js","assets/CanvasRenderer-D19zGtvQ.js","assets/RenderTargetSystem-YgqCXLgb.js","assets/WebGLRenderer-dVMAqWEa.js","assets/WebGPURenderer-B6ChWnme.js","assets/browserAll-DbtCKGL0.js","assets/getTexelRangeRects-BJNLmGQK.js","assets/init-DcHn0hgw.js","assets/net-BqOVtCfI.js","assets/webworkerAll-C6-z7rZw.js","assets/index-Dt34rUvB.css"]</script>
+    <script type="application/json" id="code-files">["assets/index-CqktXQac.js","assets/BitmapFont-BE7yC0NK.js","assets/CanvasRenderer-C84Oeh2m.js","assets/RenderTargetSystem-DutRvTEE.js","assets/WebGLRenderer-Bxj3w8D5.js","assets/WebGPURenderer-DnlidoLg.js","assets/browserAll-B3h6DpjB.js","assets/getTexelRangeRects-BZ9v0azP.js","assets/init-BC2WomkA.js","assets/looks-CbctsYZ8.js","assets/net-2iaC6OIE.js","assets/webworkerAll-DZRRLgLo.js","assets/index-C7FJCx3H.css"]</script>
   </body>
 </html>
