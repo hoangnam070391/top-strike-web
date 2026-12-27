@@ -1360,5 +1360,13 @@
 "Turban": "Тюрбан",
 "Brocade Cap": "Парчовая шапка",
 "Woven Basket": "Плетёная корзина",
-"Moon Lute": "Лунная лютня"
+"Moon Lute": "Лунная лютня",
+"Teammate killed": "Убит союзник",
+"alive": "жив",
+"Kills through armor at {0} m: <0> body shots or <1> headshot": "Убивает сквозь броню с {0} м: <0> в тело или <1> в голову",
+"Teammate": "Союзник",
+"The server was restarted, and your room has ended": "Сервер перезапущен, ваша комната закрыта",
+"Won {0} times": "Побед: {0}",
+"{0} tries so far": "Попыток: {0}",
+"{0} s": "{0} с"
 }

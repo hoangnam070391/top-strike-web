@@ -1360,5 +1360,13 @@
 "Turban": "头帕",
 "Brocade Cap": "织锦帽",
 "Woven Basket": "竹背篓",
-"Moon Lute": "月琴"
+"Moon Lute": "月琴",
+"Teammate killed": "误杀队友",
+"alive": "存活",
+"Kills through armor at {0} m: <0> body shots or <1> headshot": "{0} 米处击杀有甲目标：身体 <0> 枪或爆头 <1> 枪",
+"Teammate": "队友",
+"The server was restarted, and your room has ended": "服务器已重启，你的房间已结束",
+"Won {0} times": "夺冠 {0} 次",
+"{0} tries so far": "已尝试 {0} 次",
+"{0} s": "{0} 秒"
 }

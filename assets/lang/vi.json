@@ -1360,5 +1360,13 @@
 "Turban": "Khăn đóng",
 "Brocade Cap": "Mũ thổ cẩm",
 "Woven Basket": "Gùi",
-"Moon Lute": "Đàn nguyệt"
+"Moon Lute": "Đàn nguyệt",
+"Teammate killed": "Bắn chết đồng đội",
+"alive": "còn sống",
+"Kills through armor at {0} m: <0> body shots or <1> headshot": "Hạ người mặc giáp ở {0} m: <0> phát thân hoặc <1> headshot",
+"Teammate": "Đồng đội",
+"The server was restarted, and your room has ended": "Máy chủ vừa khởi động lại, phòng của bạn đã đóng",
+"Won {0} times": "Vô địch {0} lần",
+"{0} tries so far": "Đã thử {0} lần",
+"{0} s": "{0} giây"
 }

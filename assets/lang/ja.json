@@ -1360,5 +1360,13 @@
 "Turban": "ターバン",
 "Brocade Cap": "錦織の帽子",
 "Woven Basket": "編みかご",
-"Moon Lute": "月琴"
+"Moon Lute": "月琴",
+"Teammate killed": "味方を倒してしまった",
+"alive": "生存",
+"Kills through armor at {0} m: <0> body shots or <1> headshot": "{0} m でアーマー相手に：胴 <0> 発か頭 <1> 発",
+"Teammate": "味方",
+"The server was restarted, and your room has ended": "サーバーが再起動し、ルームは終了しました",
+"Won {0} times": "{0}回優勝",
+"{0} tries so far": "これまで{0}回挑戦",
+"{0} s": "{0} 秒"
 }

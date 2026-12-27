@@ -1360,5 +1360,13 @@
 "Turban": "Turbante",
 "Brocade Cap": "Gorro de brocado",
 "Woven Basket": "Cesta tejida",
-"Moon Lute": "Laúd lunar"
+"Moon Lute": "Laúd lunar",
+"Teammate killed": "Has matado a un compañero",
+"alive": "vivo",
+"Kills through armor at {0} m: <0> body shots or <1> headshot": "Baja con blindaje a {0} m: <0> tiros al cuerpo o <1> a la cabeza",
+"Teammate": "Compañero",
+"The server was restarted, and your room has ended": "El servidor se reinició y tu sala terminó",
+"Won {0} times": "Ganada {0} veces",
+"{0} tries so far": "{0} intentos hasta ahora",
+"{0} s": "{0} s"
 }

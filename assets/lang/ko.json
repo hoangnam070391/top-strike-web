@@ -1360,5 +1360,13 @@
 "Turban": "터번",
 "Brocade Cap": "비단 모자",
 "Woven Basket": "엮은 바구니",
-"Moon Lute": "월금"
+"Moon Lute": "월금",
+"Teammate killed": "아군 사살",
+"alive": "생존",
+"Kills through armor at {0} m: <0> body shots or <1> headshot": "{0} m에서 방탄 상대 처치: 몸통 <0>발 또는 머리 <1>발",
+"Teammate": "아군",
+"The server was restarted, and your room has ended": "서버가 다시 시작되어 방이 종료되었습니다",
+"Won {0} times": "{0}번 우승",
+"{0} tries so far": "지금까지 {0}번 도전",
+"{0} s": "{0}초"
 }

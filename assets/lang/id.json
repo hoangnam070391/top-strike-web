@@ -1360,5 +1360,13 @@
 "Turban": "Serban",
 "Brocade Cap": "Topi brokat",
 "Woven Basket": "Keranjang anyaman",
-"Moon Lute": "Kecapi bulan"
+"Moon Lute": "Kecapi bulan",
+"Teammate killed": "Rekan tim terbunuh",
+"alive": "hidup",
+"Kills through armor at {0} m: <0> body shots or <1> headshot": "Mematikan lewat zirah di {0} m: <0> tembakan badan atau <1> headshot",
+"Teammate": "Rekan tim",
+"The server was restarted, and your room has ended": "Server dimulai ulang, dan ruangmu sudah berakhir",
+"Won {0} times": "Menang {0} kali",
+"{0} tries so far": "Sudah {0} kali mencoba",
+"{0} s": "{0} dtk"
 }
