@@ -1222,7 +1222,6 @@
 "Brocade": "Brocart",
 "Folk Print": "Estampe populaire",
 "Lotus": "Lotus",
-"Vietnam": "Vietnam",
 "Headgear": "Couvre-chef",
 "On your head, whichever side you play": "Sur votre tête, quel que soit votre camp",
 "On your back": "Sur le dos",
@@ -1353,5 +1352,13 @@
 "Won, the next one in {0} day": "Gagnée, la prochaine dans {0} jour",
 "Back to full screen": "Revenir en plein écran",
 "Side button": "Bouton latéral",
-"Side button 2": "Bouton latéral 2"
+"Side button 2": "Bouton latéral 2",
+"Targets that come back, and every gun is free. Nothing counts here.": "Des cibles qui reviennent et toutes les armes gratuites. Rien ne compte ici.",
+"Start practice": "Commencer l'entraînement",
+"Conical Hat": "Chapeau conique",
+"Checked Scarf": "Foulard à carreaux",
+"Turban": "Turban",
+"Brocade Cap": "Bonnet de brocart",
+"Woven Basket": "Panier tressé",
+"Moon Lute": "Luth lune"
 }

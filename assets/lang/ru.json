@@ -1222,7 +1222,6 @@
 "Brocade": "Парча",
 "Folk Print": "Народный лубок",
 "Lotus": "Лотос",
-"Vietnam": "Вьетнам",
 "Headgear": "Головной убор",
 "On your head, whichever side you play": "На голове, за какую бы сторону вы ни играли",
 "On your back": "На спине",
@@ -1353,5 +1352,13 @@
 "Won, the next one in {0} day": "Выигран, следующий через {0} день",
 "Back to full screen": "Вернуться в полный экран",
 "Side button": "Боковая кнопка",
-"Side button 2": "Боковая кнопка 2"
+"Side button 2": "Боковая кнопка 2",
+"Targets that come back, and every gun is free. Nothing counts here.": "Мишени появляются снова, всё оружие бесплатно. Здесь ничего не засчитывается.",
+"Start practice": "Начать тренировку",
+"Conical Hat": "Коническая шляпа",
+"Checked Scarf": "Клетчатый платок",
+"Turban": "Тюрбан",
+"Brocade Cap": "Парчовая шапка",
+"Woven Basket": "Плетёная корзина",
+"Moon Lute": "Лунная лютня"
 }

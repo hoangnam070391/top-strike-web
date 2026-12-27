@@ -1222,7 +1222,6 @@
 "Brocade": "錦織",
 "Folk Print": "民画",
 "Lotus": "蓮",
-"Vietnam": "ベトナム",
 "Headgear": "頭装備",
 "On your head, whichever side you play": "どちらの陣営でも頭にかぶる",
 "On your back": "背中",
@@ -1353,5 +1352,13 @@
 "Won, the next one in {0} day": "優勝済み、次は{0}日後",
 "Back to full screen": "全画面に戻る",
 "Side button": "サイドボタン",
-"Side button 2": "サイドボタン2"
+"Side button 2": "サイドボタン2",
+"Targets that come back, and every gun is free. Nothing counts here.": "的は何度でも戻り、銃はすべて無料。ここでの結果は記録に影響しません。",
+"Start practice": "練習を始める",
+"Conical Hat": "ノンラー（円すい笠）",
+"Checked Scarf": "チェックのスカーフ",
+"Turban": "ターバン",
+"Brocade Cap": "錦織の帽子",
+"Woven Basket": "編みかご",
+"Moon Lute": "月琴"
 }
