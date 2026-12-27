@@ -1368,5 +1368,6 @@
 "The server was restarted, and your room has ended": "服务器已重启，你的房间已结束",
 "Won {0} times": "夺冠 {0} 次",
 "{0} tries so far": "已尝试 {0} 次",
-"{0} s": "{0} 秒"
+"{0} s": "{0} 秒",
+"This name is taken": "这个名字已被使用"
 }

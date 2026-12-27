@@ -1368,5 +1368,6 @@
 "The server was restarted, and your room has ended": "El servidor se reinició y tu sala terminó",
 "Won {0} times": "Ganada {0} veces",
 "{0} tries so far": "{0} intentos hasta ahora",
-"{0} s": "{0} s"
+"{0} s": "{0} s",
+"This name is taken": "Ese nombre ya existe"
 }

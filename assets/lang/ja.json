@@ -1368,5 +1368,6 @@
 "The server was restarted, and your room has ended": "サーバーが再起動し、ルームは終了しました",
 "Won {0} times": "{0}回優勝",
 "{0} tries so far": "これまで{0}回挑戦",
-"{0} s": "{0} 秒"
+"{0} s": "{0} 秒",
+"This name is taken": "この名前は使われています"
 }

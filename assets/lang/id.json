@@ -1368,5 +1368,6 @@
 "The server was restarted, and your room has ended": "Server dimulai ulang, dan ruangmu sudah berakhir",
 "Won {0} times": "Menang {0} kali",
 "{0} tries so far": "Sudah {0} kali mencoba",
-"{0} s": "{0} dtk"
+"{0} s": "{0} dtk",
+"This name is taken": "Nama ini sudah dipakai"
 }

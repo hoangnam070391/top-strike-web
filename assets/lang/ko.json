@@ -1368,5 +1368,6 @@
 "The server was restarted, and your room has ended": "서버가 다시 시작되어 방이 종료되었습니다",
 "Won {0} times": "{0}번 우승",
 "{0} tries so far": "지금까지 {0}번 도전",
-"{0} s": "{0}초"
+"{0} s": "{0}초",
+"This name is taken": "이미 사용 중인 이름입니다"
 }

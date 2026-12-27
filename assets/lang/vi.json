@@ -1368,5 +1368,6 @@
 "The server was restarted, and your room has ended": "Máy chủ vừa khởi động lại, phòng của bạn đã đóng",
 "Won {0} times": "Vô địch {0} lần",
 "{0} tries so far": "Đã thử {0} lần",
-"{0} s": "{0} giây"
+"{0} s": "{0} giây",
+"This name is taken": "Tên này đã có người dùng"
 }

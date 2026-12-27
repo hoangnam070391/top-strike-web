@@ -14,8 +14,8 @@
     <link rel="manifest" href="app.webmanifest" />
     <title>TopStrike</title>
     <meta name="description" content="Free top-down tactical shooter in the browser. Plant or defuse the bomb, buy guns, play with friends or against bots. Nothing to install." />
-    <script type="module" crossorigin src="./assets/index-WGjb5m0z.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D0kLHBLw.css">
+    <script type="module" crossorigin src="./assets/index-C45JiO_t.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BGGjpdjf.css">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TopStrike">
@@ -40,11 +40,11 @@
     <link rel="preload" href="./assets/maps/lantern_card.webp?v=RDLIYpi0" as="image">
     <link rel="preload" href="./assets/maps/oasis.json?v=IcyF4QME" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/oasis_card.webp?v=GVW1TtsS" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-DoEVT6LC.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-BQh7Qzu9.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-yv4rFf9o.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-BEZaGzs0.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-DWrNJ39G.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-DENAOWt0.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-CS2ST_EG.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-Cf2iws2k.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-iotlKa2T.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-DyumM5gg.js" crossorigin="">
   </head>
   <body>
     <noscript>TopStrike needs JavaScript. Please turn it on for this page.</noscript>
@@ -56,6 +56,7 @@
         <div id="touch-pad"></div>
         <div id="move-stick" class="stick rest" hidden><i></i></div>
         <div id="aim-stick" class="stick rest" hidden><i></i></div>
+        <button class="ui" id="touch-fire" aria-label="Fire" hidden><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5" /><path d="M12 2v6M12 16v6M2 12h6M16 12h6" /></svg></i></button>
         <div id="touch-buttons">
           <button class="ui" id="touch-use" hidden>USE</button>
           <button class="ui" id="touch-scope" hidden>Scope</button>
@@ -170,6 +171,7 @@
         <div id="player">
           <div id="player-badge"></div>
           <label class="name"><span>Your name</span><input id="nickname" maxlength="16" spellcheck="false" autocomplete="off" /></label>
+          <div id="name-taken" role="status" hidden><span>This name is taken</span><button class="ui" translate="no"></button></div>
           <div id="player-rank"></div>
           <div id="player-next"></div>
         </div>
@@ -262,6 +264,6 @@
     </div>
 
     <div id="loading"><div><h1>TOP<span>STRIKE</span></h1><i><u></u></i><p id="loading-text">Loading</p></div></div>
-    <script type="application/json" id="code-files">["assets/index-WGjb5m0z.js","assets/BitmapFont-2AOXlUcf.js","assets/CanvasRenderer-D6Zp3Eaz.js","assets/RenderTargetSystem-yv4rFf9o.js","assets/WebGLRenderer-DoEVT6LC.js","assets/WebGPURenderer-wZQbP6Jk.js","assets/browserAll-BEZaGzs0.js","assets/getTexelRangeRects-BQh7Qzu9.js","assets/init-DWrNJ39G.js","assets/looks-CbctsYZ8.js","assets/net-aQjk3hYv.js","assets/webworkerAll-DsIltSQh.js","assets/index-D0kLHBLw.css"]</script>
+    <script type="application/json" id="code-files">["assets/index-C45JiO_t.js","assets/BitmapFont-B2mAppdp.js","assets/CanvasRenderer-MltLTrGO.js","assets/RenderTargetSystem-Cf2iws2k.js","assets/WebGLRenderer-DENAOWt0.js","assets/WebGPURenderer-B8MYfSyU.js","assets/browserAll-iotlKa2T.js","assets/getTexelRangeRects-CS2ST_EG.js","assets/init-DyumM5gg.js","assets/looks-CbctsYZ8.js","assets/net-BCMQFM3S.js","assets/webworkerAll-D-7WgHZq.js","assets/index-BGGjpdjf.css"]</script>
   </body>
 </html>

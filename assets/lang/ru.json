@@ -1368,5 +1368,6 @@
 "The server was restarted, and your room has ended": "Сервер перезапущен, ваша комната закрыта",
 "Won {0} times": "Побед: {0}",
 "{0} tries so far": "Попыток: {0}",
-"{0} s": "{0} с"
+"{0} s": "{0} с",
+"This name is taken": "Это имя уже занято"
 }
