@@ -962,7 +962,6 @@
 "Something broke in this match, sorry. Please start a new one": "Algo quebrou nesta partida, desculpe. Comece uma nova",
 "Too many wrong codes. Wait a minute, then try again": "Códigos errados demais. Espere um minuto e tente de novo",
 "You made many rooms in a short time. Wait a minute, then try again": "Você criou muitas salas em pouco tempo. Espere um minuto e tente de novo",
-"All private rooms are taken now. Play in the public match, or try again in some minutes": "Todas as salas privadas estão ocupadas. Jogue a partida pública ou tente em alguns minutos",
 "This room was closed: nobody did anything in it, and others wanted to play": "Esta sala foi fechada: ninguém fazia nada nela, e outros queriam jogar",
 "Challenge done: {0}": "Desafio cumprido: {0}",
 "{0}, bronze": "{0}, bronze",
@@ -1322,7 +1321,6 @@
 "No connection": "Sem conexão",
 "The match is full": "A partida está cheia",
 "There are no private rooms here": "Não há salas privadas aqui",
-"No more rooms now. Play in the public match, or try again in some minutes": "Não há mais salas agora. Jogue na partida pública ou tente de novo em alguns minutos",
 "No connection. Your progress is kept on this device for now": "Sem conexão. Por enquanto seu progresso fica neste dispositivo",
 "Logged in with {0}. Your progress is saved online": "Conectado com {0}. Seu progresso é salvo online",
 "Thank you! It is sent as soon as there is a connection.": "Obrigado! Será enviado assim que houver conexão.",
@@ -1344,5 +1342,13 @@
 "Everybody": "Todos",
 "This match is over. Choose another one": "Esta partida acabou. Escolha outra",
 "No free match in this mode now. Choose one from the list, or another mode": "Nenhuma partida livre neste modo. Escolha uma da lista ou outro modo",
-"Wingman on {0}": "Dupla em {0}"
+"Wingman on {0}": "Dupla em {0}",
+"Privacy": "Privacidade",
+"Remove?": "Remover?",
+"Remove from the room": "Remover da sala",
+"The host removed you from this room": "O anfitrião removeu você desta sala",
+"All rooms are taken now. Join an open match, or try again in some minutes": "Todas as salas estão ocupadas. Entre numa partida aberta ou tente de novo em alguns minutos",
+"No more rooms now. Join an open match, or try again in some minutes": "Não há mais salas agora. Entre numa partida aberta ou tente de novo em alguns minutos",
+"The Cup of the Week: {0} day left": "A copa da semana: falta {0} dia",
+"Won, the next one in {0} day": "Vencida, a próxima em {0} dia"
 }

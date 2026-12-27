@@ -962,7 +962,6 @@
 "Something broke in this match, sorry. Please start a new one": "这场比赛出错了，抱歉。请开始新的一场",
 "Too many wrong codes. Wait a minute, then try again": "房间码错误次数太多。等一分钟再试",
 "You made many rooms in a short time. Wait a minute, then try again": "你短时间内创建了太多房间。等一分钟再试",
-"All private rooms are taken now. Play in the public match, or try again in some minutes": "私人房间已满。请玩公开比赛，或几分钟后再试",
 "This room was closed: nobody did anything in it, and others wanted to play": "房间已关闭：里面没人活动，而别人在等位置",
 "Challenge done: {0}": "挑战完成：{0}",
 "{0}, bronze": "{0}，铜",
@@ -1322,7 +1321,6 @@
 "No connection": "无法连接",
 "The match is full": "比赛已满",
 "There are no private rooms here": "这里没有私人房间",
-"No more rooms now. Play in the public match, or try again in some minutes": "现在没有更多房间。请玩公开比赛，或几分钟后再试",
 "No connection. Your progress is kept on this device for now": "无法连接。进度暂时保存在这台设备上",
 "Logged in with {0}. Your progress is saved online": "已通过 {0} 登录。进度已在线保存",
 "Thank you! It is sent as soon as there is a connection.": "谢谢！连接恢复后就会发送。",
@@ -1344,5 +1342,13 @@
 "Everybody": "所有人",
 "This match is over. Choose another one": "这场比赛已结束。请选择另一场",
 "No free match in this mode now. Choose one from the list, or another mode": "此模式暂无空位。请从列表中选一场，或换个模式",
-"Wingman on {0}": "双人组：{0}"
+"Wingman on {0}": "双人组：{0}",
+"Privacy": "隐私",
+"Remove?": "移出？",
+"Remove from the room": "移出房间",
+"The host removed you from this room": "房主将你移出了房间",
+"All rooms are taken now. Join an open match, or try again in some minutes": "房间已满。加入公开比赛，或几分钟后再试",
+"No more rooms now. Join an open match, or try again in some minutes": "现在无法创建更多房间。加入公开比赛，或几分钟后再试",
+"The Cup of the Week: {0} day left": "每周杯：还剩 {0} 天",
+"Won, the next one in {0} day": "已夺冠，下一届在 {0} 天后"
 }

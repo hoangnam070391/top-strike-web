@@ -962,7 +962,6 @@
 "Something broke in this match, sorry. Please start a new one": "この試合で問題が起きました。すみませんが、新しい試合を始めてください",
 "Too many wrong codes. Wait a minute, then try again": "コードの間違いが多すぎます。1分待ってから試してください",
 "You made many rooms in a short time. Wait a minute, then try again": "短時間にルームを作りすぎました。1分待ってから試してください",
-"All private rooms are taken now. Play in the public match, or try again in some minutes": "プライベートルームは満室です。公開マッチで遊ぶか、数分後に試してください",
 "This room was closed: nobody did anything in it, and others wanted to play": "このルームは閉じられました：誰も操作せず、他の人が待っていました",
 "Challenge done: {0}": "チャレンジ達成：{0}",
 "{0}, bronze": "{0}、ブロンズ",
@@ -1322,7 +1321,6 @@
 "No connection": "接続できません",
 "The match is full": "マッチは満員です",
 "There are no private rooms here": "ここにはプライベートルームがありません",
-"No more rooms now. Play in the public match, or try again in some minutes": "今はこれ以上ルームを作れません。公開マッチで遊ぶか、数分後にもう一度お試しください",
 "No connection. Your progress is kept on this device for now": "接続できません。進行状況は今のところこの端末に保存されます",
 "Logged in with {0}. Your progress is saved online": "{0}でログイン中。進行状況はオンラインに保存されます",
 "Thank you! It is sent as soon as there is a connection.": "ありがとうございます！接続でき次第送信されます。",
@@ -1344,5 +1342,13 @@
 "Everybody": "全員",
 "This match is over. Choose another one": "このマッチは終わりました。別のマッチを選んでください",
 "No free match in this mode now. Choose one from the list, or another mode": "このモードに空きマッチがありません。リストから選ぶか、別のモードにしてください",
-"Wingman on {0}": "ウィングマン：{0}"
+"Wingman on {0}": "ウィングマン：{0}",
+"Privacy": "プライバシー",
+"Remove?": "外す？",
+"Remove from the room": "部屋から外す",
+"The host removed you from this room": "ホストがあなたを部屋から外しました",
+"All rooms are taken now. Join an open match, or try again in some minutes": "今はすべての部屋が使用中です。公開中の試合に参加するか、数分後にもう一度お試しください",
+"No more rooms now. Join an open match, or try again in some minutes": "今は新しい部屋を作れません。公開中の試合に参加するか、数分後にもう一度お試しください",
+"The Cup of the Week: {0} day left": "今週のカップ：残り{0}日",
+"Won, the next one in {0} day": "優勝済み、次は{0}日後"
 }

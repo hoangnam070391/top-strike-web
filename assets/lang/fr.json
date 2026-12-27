@@ -962,7 +962,6 @@
 "Something broke in this match, sorry. Please start a new one": "Quelque chose a cassé dans ce match, désolé. Lancez-en un nouveau",
 "Too many wrong codes. Wait a minute, then try again": "Trop de codes faux. Attendez une minute et réessayez",
 "You made many rooms in a short time. Wait a minute, then try again": "Vous avez créé beaucoup de salons en peu de temps. Attendez une minute et réessayez",
-"All private rooms are taken now. Play in the public match, or try again in some minutes": "Tous les salons privés sont pris. Jouez au match public, ou réessayez dans quelques minutes",
 "This room was closed: nobody did anything in it, and others wanted to play": "Ce salon a été fermé : personne n'y faisait rien, et d'autres voulaient jouer",
 "Challenge done: {0}": "Défi réussi : {0}",
 "{0}, bronze": "{0}, bronze",
@@ -1322,7 +1321,6 @@
 "No connection": "Pas de connexion",
 "The match is full": "Le match est complet",
 "There are no private rooms here": "Il n'y a pas de salons privés ici",
-"No more rooms now. Play in the public match, or try again in some minutes": "Plus de salons pour l'instant. Joue dans le match public ou réessaie dans quelques minutes",
 "No connection. Your progress is kept on this device for now": "Pas de connexion. Pour l'instant, ta progression reste sur cet appareil",
 "Logged in with {0}. Your progress is saved online": "Connecté avec {0}. Ta progression est enregistrée en ligne",
 "Thank you! It is sent as soon as there is a connection.": "Merci ! Ce sera envoyé dès qu'il y aura une connexion.",
@@ -1344,5 +1342,13 @@
 "Everybody": "Tout le monde",
 "This match is over. Choose another one": "Ce match est terminé. Choisis-en un autre",
 "No free match in this mode now. Choose one from the list, or another mode": "Aucun match libre dans ce mode. Choisis-en un dans la liste ou un autre mode",
-"Wingman on {0}": "Binôme sur {0}"
+"Wingman on {0}": "Binôme sur {0}",
+"Privacy": "Confidentialité",
+"Remove?": "Exclure ?",
+"Remove from the room": "Exclure du salon",
+"The host removed you from this room": "L'hôte t'a exclu de ce salon",
+"All rooms are taken now. Join an open match, or try again in some minutes": "Tous les salons sont pris. Rejoins un match ouvert ou réessaie dans quelques minutes",
+"No more rooms now. Join an open match, or try again in some minutes": "Plus de salons pour le moment. Rejoins un match ouvert ou réessaie dans quelques minutes",
+"The Cup of the Week: {0} day left": "La coupe de la semaine : encore {0} jour",
+"Won, the next one in {0} day": "Gagnée, la prochaine dans {0} jour"
 }

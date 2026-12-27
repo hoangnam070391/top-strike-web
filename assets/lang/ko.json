@@ -962,7 +962,6 @@
 "Something broke in this match, sorry. Please start a new one": "이 경기에 문제가 생겼습니다. 죄송하지만 새로 시작하세요",
 "Too many wrong codes. Wait a minute, then try again": "잘못된 코드가 너무 많습니다. 1분 뒤 다시 시도하세요",
 "You made many rooms in a short time. Wait a minute, then try again": "짧은 시간에 방을 너무 많이 만들었습니다. 1분 뒤 다시 시도하세요",
-"All private rooms are taken now. Play in the public match, or try again in some minutes": "비공개 방이 모두 찼습니다. 공개 경기를 하거나 몇 분 뒤 다시 시도하세요",
 "This room was closed: nobody did anything in it, and others wanted to play": "방이 닫혔습니다: 아무도 활동하지 않았고 다른 사람들이 기다렸습니다",
 "Challenge done: {0}": "도전 과제 달성: {0}",
 "{0}, bronze": "{0}, 동",
@@ -1322,7 +1321,6 @@
 "No connection": "연결할 수 없습니다",
 "The match is full": "매치가 가득 찼습니다",
 "There are no private rooms here": "여기에는 비공개 방이 없습니다",
-"No more rooms now. Play in the public match, or try again in some minutes": "지금은 방을 더 만들 수 없습니다. 공개 매치에서 플레이하거나 몇 분 뒤 다시 시도하세요",
 "No connection. Your progress is kept on this device for now": "연결할 수 없습니다. 진행 상황은 당분간 이 기기에 저장됩니다",
 "Logged in with {0}. Your progress is saved online": "{0}(으)로 로그인됨. 진행 상황은 온라인에 저장됩니다",
 "Thank you! It is sent as soon as there is a connection.": "감사합니다! 연결되는 대로 전송됩니다.",
@@ -1344,5 +1342,13 @@
 "Everybody": "모두",
 "This match is over. Choose another one": "이 매치는 끝났습니다. 다른 매치를 고르세요",
 "No free match in this mode now. Choose one from the list, or another mode": "지금 이 모드에는 빈 매치가 없습니다. 목록에서 고르거나 다른 모드를 선택하세요",
-"Wingman on {0}": "윙맨: {0}"
+"Wingman on {0}": "윙맨: {0}",
+"Privacy": "개인정보",
+"Remove?": "내보낼까요?",
+"Remove from the room": "방에서 내보내기",
+"The host removed you from this room": "방장이 이 방에서 내보냈습니다",
+"All rooms are taken now. Join an open match, or try again in some minutes": "지금은 모든 방이 사용 중입니다. 열린 경기에 참가하거나 몇 분 뒤에 다시 시도하세요",
+"No more rooms now. Join an open match, or try again in some minutes": "지금은 방을 더 만들 수 없습니다. 열린 경기에 참가하거나 몇 분 뒤에 다시 시도하세요",
+"The Cup of the Week: {0} day left": "주간 컵: {0}일 남음",
+"Won, the next one in {0} day": "우승, 다음은 {0}일 뒤"
 }

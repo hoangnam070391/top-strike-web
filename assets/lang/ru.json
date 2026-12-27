@@ -962,7 +962,6 @@
 "Something broke in this match, sorry. Please start a new one": "В этом матче что-то сломалось, извините. Начните новый",
 "Too many wrong codes. Wait a minute, then try again": "Слишком много неверных кодов. Подождите минуту и попробуйте снова",
 "You made many rooms in a short time. Wait a minute, then try again": "Вы создали много комнат за короткое время. Подождите минуту и попробуйте снова",
-"All private rooms are taken now. Play in the public match, or try again in some minutes": "Все закрытые комнаты заняты. Играйте в открытом матче или попробуйте через несколько минут",
 "This room was closed: nobody did anything in it, and others wanted to play": "Комната закрыта: в ней никто ничего не делал, а другие хотели играть",
 "Challenge done: {0}": "Испытание выполнено: {0}",
 "{0}, bronze": "{0}, бронза",
@@ -1322,7 +1321,6 @@
 "No connection": "Нет соединения",
 "The match is full": "Матч заполнен",
 "There are no private rooms here": "Здесь нет закрытых комнат",
-"No more rooms now. Play in the public match, or try again in some minutes": "Свободных комнат сейчас нет. Играйте в открытом матче или попробуйте через несколько минут",
 "No connection. Your progress is kept on this device for now": "Нет соединения. Пока прогресс хранится на этом устройстве",
 "Logged in with {0}. Your progress is saved online": "Вход через {0}. Прогресс сохраняется онлайн",
 "Thank you! It is sent as soon as there is a connection.": "Спасибо! Отправим, как только появится соединение.",
@@ -1344,5 +1342,13 @@
 "Everybody": "Все",
 "This match is over. Choose another one": "Этот матч закончился. Выберите другой",
 "No free match in this mode now. Choose one from the list, or another mode": "В этом режиме нет свободных матчей. Выберите матч из списка или другой режим",
-"Wingman on {0}": "Напарники: {0}"
+"Wingman on {0}": "Напарники: {0}",
+"Privacy": "Конфиденциальность",
+"Remove?": "Убрать?",
+"Remove from the room": "Убрать из комнаты",
+"The host removed you from this room": "Хозяин убрал вас из этой комнаты",
+"All rooms are taken now. Join an open match, or try again in some minutes": "Все комнаты сейчас заняты. Войдите в открытый матч или попробуйте через несколько минут",
+"No more rooms now. Join an open match, or try again in some minutes": "Комнат сейчас больше нет. Войдите в открытый матч или попробуйте через несколько минут",
+"The Cup of the Week: {0} day left": "Кубок недели: остался {0} день",
+"Won, the next one in {0} day": "Выигран, следующий через {0} день"
 }

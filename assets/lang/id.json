@@ -962,7 +962,6 @@
 "Something broke in this match, sorry. Please start a new one": "Ada yang rusak di laga ini, maaf. Mulailah yang baru",
 "Too many wrong codes. Wait a minute, then try again": "Terlalu banyak kode salah. Tunggu satu menit, lalu coba lagi",
 "You made many rooms in a short time. Wait a minute, then try again": "Kamu membuat banyak ruang dalam waktu singkat. Tunggu satu menit, lalu coba lagi",
-"All private rooms are taken now. Play in the public match, or try again in some minutes": "Semua ruang pribadi terpakai. Main di laga publik, atau coba lagi beberapa menit lagi",
 "This room was closed: nobody did anything in it, and others wanted to play": "Ruang ini ditutup: tak ada yang melakukan apa pun, dan orang lain ingin bermain",
 "Challenge done: {0}": "Tantangan selesai: {0}",
 "{0}, bronze": "{0}, perunggu",
@@ -1322,7 +1321,6 @@
 "No connection": "Tidak ada koneksi",
 "The match is full": "Match sudah penuh",
 "There are no private rooms here": "Tidak ada ruang pribadi di sini",
-"No more rooms now. Play in the public match, or try again in some minutes": "Tidak ada ruang lagi sekarang. Main di match publik, atau coba lagi beberapa menit lagi",
 "No connection. Your progress is kept on this device for now": "Tidak ada koneksi. Untuk sementara kemajuanmu disimpan di perangkat ini",
 "Logged in with {0}. Your progress is saved online": "Masuk dengan {0}. Kemajuanmu disimpan online",
 "Thank you! It is sent as soon as there is a connection.": "Terima kasih! Akan dikirim begitu ada koneksi.",
@@ -1344,5 +1342,13 @@
 "Everybody": "Semua orang",
 "This match is over. Choose another one": "Match ini sudah selesai. Pilih yang lain",
 "No free match in this mode now. Choose one from the list, or another mode": "Tidak ada match kosong di mode ini. Pilih satu dari daftar, atau mode lain",
-"Wingman on {0}": "Wingman di {0}"
+"Wingman on {0}": "Wingman di {0}",
+"Privacy": "Privasi",
+"Remove?": "Keluarkan?",
+"Remove from the room": "Keluarkan dari ruang",
+"The host removed you from this room": "Tuan rumah mengeluarkanmu dari ruang ini",
+"All rooms are taken now. Join an open match, or try again in some minutes": "Semua ruang sedang terpakai. Ikuti pertandingan terbuka, atau coba lagi beberapa menit lagi",
+"No more rooms now. Join an open match, or try again in some minutes": "Tidak ada ruang lagi sekarang. Ikuti pertandingan terbuka, atau coba lagi beberapa menit lagi",
+"The Cup of the Week: {0} day left": "Piala minggu ini: {0} hari lagi",
+"Won, the next one in {0} day": "Menang, berikutnya {0} hari lagi"
 }

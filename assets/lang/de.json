@@ -962,7 +962,6 @@
 "Something broke in this match, sorry. Please start a new one": "In diesem Match ging etwas kaputt, sorry. Bitte starte ein neues",
 "Too many wrong codes. Wait a minute, then try again": "Zu viele falsche Codes. Warte eine Minute und versuch es nochmal",
 "You made many rooms in a short time. Wait a minute, then try again": "Du hast in kurzer Zeit viele Räume erstellt. Warte eine Minute und versuch es nochmal",
-"All private rooms are taken now. Play in the public match, or try again in some minutes": "Alle privaten Räume sind belegt. Spiel im offenen Match oder versuch es in ein paar Minuten nochmal",
 "This room was closed: nobody did anything in it, and others wanted to play": "Dieser Raum wurde geschlossen: Niemand tat etwas darin, und andere wollten spielen",
 "Challenge done: {0}": "Herausforderung geschafft: {0}",
 "{0}, bronze": "{0}, Bronze",
@@ -1322,7 +1321,6 @@
 "No connection": "Keine Verbindung",
 "The match is full": "Das Match ist voll",
 "There are no private rooms here": "Hier gibt es keine privaten Räume",
-"No more rooms now. Play in the public match, or try again in some minutes": "Gerade gibt es keine weiteren Räume. Spiel im öffentlichen Match oder versuch es in ein paar Minuten noch einmal",
 "No connection. Your progress is kept on this device for now": "Keine Verbindung. Dein Fortschritt bleibt vorerst auf diesem Gerät",
 "Logged in with {0}. Your progress is saved online": "Angemeldet mit {0}. Dein Fortschritt ist online gespeichert",
 "Thank you! It is sent as soon as there is a connection.": "Danke! Es wird gesendet, sobald es eine Verbindung gibt.",
@@ -1344,5 +1342,13 @@
 "Everybody": "Alle",
 "This match is over. Choose another one": "Dieses Match ist vorbei. Wähle ein anderes",
 "No free match in this mode now. Choose one from the list, or another mode": "Gerade ist in diesem Modus kein Match frei. Wähle eins aus der Liste oder einen anderen Modus",
-"Wingman on {0}": "Wingman auf {0}"
+"Wingman on {0}": "Wingman auf {0}",
+"Privacy": "Datenschutz",
+"Remove?": "Entfernen?",
+"Remove from the room": "Aus dem Raum entfernen",
+"The host removed you from this room": "Der Gastgeber hat dich aus diesem Raum entfernt",
+"All rooms are taken now. Join an open match, or try again in some minutes": "Alle Räume sind gerade belegt. Spiele in einem offenen Match mit oder versuche es in ein paar Minuten wieder",
+"No more rooms now. Join an open match, or try again in some minutes": "Gerade gibt es keine Räume mehr. Spiele in einem offenen Match mit oder versuche es in ein paar Minuten wieder",
+"The Cup of the Week: {0} day left": "Der Pokal der Woche: noch {0} Tag",
+"Won, the next one in {0} day": "Gewonnen, der nächste in {0} Tag"
 }

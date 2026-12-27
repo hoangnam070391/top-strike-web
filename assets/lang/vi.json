@@ -962,7 +962,6 @@
 "Something broke in this match, sorry. Please start a new one": "Trận này bị lỗi, xin lỗi bạn. Hãy bắt đầu trận mới",
 "Too many wrong codes. Wait a minute, then try again": "Sai mã quá nhiều lần. Chờ một phút rồi thử lại",
 "You made many rooms in a short time. Wait a minute, then try again": "Bạn tạo quá nhiều phòng trong thời gian ngắn. Chờ một phút rồi thử lại",
-"All private rooms are taken now. Play in the public match, or try again in some minutes": "Phòng riêng đang hết chỗ. Hãy chơi trận công khai, hoặc vài phút nữa thử lại",
 "This room was closed: nobody did anything in it, and others wanted to play": "Phòng này đã đóng: không ai làm gì trong phòng, mà người khác đang chờ chỗ",
 "Challenge done: {0}": "Xong thử thách: {0}",
 "{0}, bronze": "{0}, đồng",
@@ -1322,7 +1321,6 @@
 "No connection": "Không có kết nối",
 "The match is full": "Trận đã đầy",
 "There are no private rooms here": "Ở đây không có phòng riêng",
-"No more rooms now. Play in the public match, or try again in some minutes": "Giờ đã hết phòng. Hãy chơi trận công khai, hoặc vài phút nữa thử lại",
 "No connection. Your progress is kept on this device for now": "Không có kết nối. Tạm thời tiến độ lưu trên máy này",
 "Logged in with {0}. Your progress is saved online": "Đã đăng nhập bằng {0}. Tiến độ được lưu online",
 "Thank you! It is sent as soon as there is a connection.": "Cảm ơn bạn! Sẽ gửi ngay khi có kết nối.",
@@ -1344,5 +1342,13 @@
 "Everybody": "Mọi người",
 "This match is over. Choose another one": "Trận này đã kết thúc. Hãy chọn trận khác",
 "No free match in this mode now. Choose one from the list, or another mode": "Chế độ này đang hết chỗ. Hãy chọn một trận trong danh sách, hoặc chế độ khác",
-"Wingman on {0}": "Đôi bạn ở {0}"
+"Wingman on {0}": "Đôi bạn ở {0}",
+"Privacy": "Quyền riêng tư",
+"Remove?": "Đuổi?",
+"Remove from the room": "Đuổi khỏi phòng",
+"The host removed you from this room": "Chủ phòng đã đuổi bạn khỏi phòng này",
+"All rooms are taken now. Join an open match, or try again in some minutes": "Hết phòng rồi. Hãy vào một trận đang mở, hoặc thử lại sau vài phút",
+"No more rooms now. Join an open match, or try again in some minutes": "Hiện không mở thêm phòng được. Hãy vào một trận đang mở, hoặc thử lại sau vài phút",
+"The Cup of the Week: {0} day left": "Cúp tuần: còn {0} ngày",
+"Won, the next one in {0} day": "Đã vô địch, cúp mới sau {0} ngày"
 }
