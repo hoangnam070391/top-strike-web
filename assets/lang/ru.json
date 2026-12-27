@@ -1332,5 +1332,10 @@
 "You carry the bomb: hold <0> at A or B to plant, <1> drops it": "У вас бомба: удерживайте <0> на A или B, чтобы заложить, <1> — бросить",
 "You carry the bomb: hold <0> at A to plant": "У вас бомба: удерживайте <0> на A, чтобы заложить",
 "You carry the bomb: hold <0> at A to plant, <1> drops it": "У вас бомба: удерживайте <0> на A, чтобы заложить, <1> — бросить",
-"You carry the bomb: hold USE at A to plant": "У вас бомба: удерживайте ДЕЙСТВИЕ на A, чтобы заложить"
+"You carry the bomb: hold USE at A to plant": "У вас бомба: удерживайте ДЕЙСТВИЕ на A, чтобы заложить",
+"Play on every device": "Играть на любом устройстве",
+"As a guest your progress stays on this device. Log in to keep it and to play on another device.": "Как гость вы храните прогресс только на этом устройстве. Войдите, чтобы сохранить его и играть на другом устройстве.",
+"As a guest your progress stays on this device. Logging in comes soon: then it is on every device.": "Как гость вы храните прогресс только на этом устройстве. Вход скоро появится: тогда прогресс будет на всех устройствах.",
+"Sign out now? Log in again to come back": "Выйти сейчас? Войдите снова, чтобы вернуться",
+"You play as a guest on this device": "Вы играете как гость на этом устройстве"
 }

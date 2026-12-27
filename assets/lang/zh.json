@@ -1332,5 +1332,10 @@
 "You carry the bomb: hold <0> at A or B to plant, <1> drops it": "你带着炸弹：在A或B按住<0>安装，按<1>丢下",
 "You carry the bomb: hold <0> at A to plant": "你带着炸弹：在A按住<0>安装",
 "You carry the bomb: hold <0> at A to plant, <1> drops it": "你带着炸弹：在A按住<0>安装，按<1>丢下",
-"You carry the bomb: hold USE at A to plant": "你带着炸弹：在 A 按住“使用”来安装"
+"You carry the bomb: hold USE at A to plant": "你带着炸弹：在 A 按住“使用”来安装",
+"Play on every device": "在所有设备上玩",
+"As a guest your progress stays on this device. Log in to keep it and to play on another device.": "以访客身份游玩时，进度只保存在这台设备上。登录后可保留进度，并在其他设备上游玩。",
+"As a guest your progress stays on this device. Logging in comes soon: then it is on every device.": "以访客身份游玩时，进度只保存在这台设备上。登录功能即将推出，届时进度将在所有设备上同步。",
+"Sign out now? Log in again to come back": "现在退出？重新登录即可回来",
+"You play as a guest on this device": "你正在这台设备上以访客身份游玩"
 }

@@ -1332,5 +1332,10 @@
 "You carry the bomb: hold <0> at A or B to plant, <1> drops it": "Bạn mang bom: giữ <0> ở A hoặc B để đặt, <1> để thả",
 "You carry the bomb: hold <0> at A to plant": "Bạn mang bom: giữ <0> ở A để đặt",
 "You carry the bomb: hold <0> at A to plant, <1> drops it": "Bạn mang bom: giữ <0> ở A để đặt, <1> để thả",
-"You carry the bomb: hold USE at A to plant": "Bạn mang bom: giữ DÙNG ở A để đặt"
+"You carry the bomb: hold USE at A to plant": "Bạn mang bom: giữ DÙNG ở A để đặt",
+"Play on every device": "Chơi trên mọi thiết bị",
+"As a guest your progress stays on this device. Log in to keep it and to play on another device.": "Với tư cách khách, tiến độ chỉ nằm trên thiết bị này. Đăng nhập để giữ tiến độ và chơi trên thiết bị khác.",
+"As a guest your progress stays on this device. Logging in comes soon: then it is on every device.": "Với tư cách khách, tiến độ chỉ nằm trên thiết bị này. Sắp có đăng nhập: khi đó tiến độ sẽ có trên mọi thiết bị.",
+"Sign out now? Log in again to come back": "Đăng xuất ngay? Đăng nhập lại để quay lại",
+"You play as a guest on this device": "Bạn đang chơi với tư cách khách trên thiết bị này"
 }

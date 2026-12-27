@@ -1332,5 +1332,10 @@
 "You carry the bomb: hold <0> at A or B to plant, <1> drops it": "Kamu membawa bom: tahan <0> di A atau B untuk memasang, <1> menjatuhkannya",
 "You carry the bomb: hold <0> at A to plant": "Kamu membawa bom: tahan <0> di A untuk memasang",
 "You carry the bomb: hold <0> at A to plant, <1> drops it": "Kamu membawa bom: tahan <0> di A untuk memasang, <1> menjatuhkannya",
-"You carry the bomb: hold USE at A to plant": "Kamu membawa bom: tahan PAKAI di A untuk memasang"
+"You carry the bomb: hold USE at A to plant": "Kamu membawa bom: tahan PAKAI di A untuk memasang",
+"Play on every device": "Main di semua perangkat",
+"As a guest your progress stays on this device. Log in to keep it and to play on another device.": "Sebagai tamu, progresmu tetap di perangkat ini. Masuk untuk menyimpannya dan bermain di perangkat lain.",
+"As a guest your progress stays on this device. Logging in comes soon: then it is on every device.": "Sebagai tamu, progresmu tetap di perangkat ini. Fitur masuk segera hadir: nanti progresmu ada di semua perangkat.",
+"Sign out now? Log in again to come back": "Keluar sekarang? Masuk lagi untuk kembali",
+"You play as a guest on this device": "Kamu bermain sebagai tamu di perangkat ini"
 }

@@ -1332,5 +1332,10 @@
 "You carry the bomb: hold <0> at A or B to plant, <1> drops it": "爆弾を持っています：AかBで<0>を長押しして設置、<1>で落とす",
 "You carry the bomb: hold <0> at A to plant": "爆弾を持っています：Aで<0>を長押しして設置",
 "You carry the bomb: hold <0> at A to plant, <1> drops it": "爆弾を持っています：Aで<0>を長押しして設置、<1>で落とす",
-"You carry the bomb: hold USE at A to plant": "爆弾を持っています：A で「使う」を長押しして設置"
+"You carry the bomb: hold USE at A to plant": "爆弾を持っています：A で「使う」を長押しして設置",
+"Play on every device": "どの端末でも遊ぶ",
+"As a guest your progress stays on this device. Log in to keep it and to play on another device.": "ゲストの進行状況はこの端末にだけ残ります。ログインすると保存され、別の端末でも遊べます。",
+"As a guest your progress stays on this device. Logging in comes soon: then it is on every device.": "ゲストの進行状況はこの端末にだけ残ります。ログインはもうすぐ使えるようになり、どの端末でも続きから遊べます。",
+"Sign out now? Log in again to come back": "ログアウトしますか？ 戻るには再ログイン",
+"You play as a guest on this device": "この端末でゲストとして遊んでいます"
 }

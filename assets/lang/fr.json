@@ -1332,5 +1332,10 @@
 "You carry the bomb: hold <0> at A or B to plant, <1> drops it": "Vous portez la bombe : maintenez <0> en A ou B pour la poser, <1> la lâche",
 "You carry the bomb: hold <0> at A to plant": "Vous portez la bombe : maintenez <0> en A pour la poser",
 "You carry the bomb: hold <0> at A to plant, <1> drops it": "Vous portez la bombe : maintenez <0> en A pour la poser, <1> la lâche",
-"You carry the bomb: hold USE at A to plant": "Vous portez la bombe : maintenez AGIR en A pour la poser"
+"You carry the bomb: hold USE at A to plant": "Vous portez la bombe : maintenez AGIR en A pour la poser",
+"Play on every device": "Jouer sur tous les appareils",
+"As a guest your progress stays on this device. Log in to keep it and to play on another device.": "En invité, votre progression reste sur cet appareil. Connectez-vous pour la garder et jouer sur un autre appareil.",
+"As a guest your progress stays on this device. Logging in comes soon: then it is on every device.": "En invité, votre progression reste sur cet appareil. La connexion arrive bientôt : elle sera alors sur tous vos appareils.",
+"Sign out now? Log in again to come back": "Se déconnecter ? Reconnectez-vous pour revenir",
+"You play as a guest on this device": "Vous jouez en invité sur cet appareil"
 }
