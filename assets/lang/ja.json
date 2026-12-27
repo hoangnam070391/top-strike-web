@@ -1350,5 +1350,8 @@
 "All rooms are taken now. Join an open match, or try again in some minutes": "今はすべての部屋が使用中です。公開中の試合に参加するか、数分後にもう一度お試しください",
 "No more rooms now. Join an open match, or try again in some minutes": "今は新しい部屋を作れません。公開中の試合に参加するか、数分後にもう一度お試しください",
 "The Cup of the Week: {0} day left": "今週のカップ：残り{0}日",
-"Won, the next one in {0} day": "優勝済み、次は{0}日後"
+"Won, the next one in {0} day": "優勝済み、次は{0}日後",
+"Back to full screen": "全画面に戻る",
+"Side button": "サイドボタン",
+"Side button 2": "サイドボタン2"
 }
