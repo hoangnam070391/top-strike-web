@@ -11,8 +11,8 @@
     <link rel="apple-touch-icon" href="icon-full.png" />
     <link rel="manifest" href="app.webmanifest" />
     <title>TopStrike</title>
-    <script type="module" crossorigin src="./assets/index-DSBK8OUR.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DyGisceJ.css">
+    <script type="module" crossorigin src="./assets/index-DrmRvLYi.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DFgh4trB.css">
     <link rel="preload" href="./assets/ui/menu_background.webp" as="image">
     <link rel="preload" href="./assets/maps/banyan.json?v=xO7bw9eI" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/banyan_card.webp?v=znor1cx2" as="image">
@@ -28,11 +28,11 @@
     <link rel="preload" href="./assets/maps/lantern_card.webp?v=RDLIYpi0" as="image">
     <link rel="preload" href="./assets/maps/oasis.json?v=IcyF4QME" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/oasis_card.webp?v=GVW1TtsS" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-CSZq9G13.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-CJVS86Th.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-hvgYemqn.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-B_Dw4MbN.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-DjUZHARs.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-OSUG5Nr7.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-B6jOGStX.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-D-nMV7je.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-DXrA7xrn.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-pV90hP_u.js" crossorigin="">
   </head>
   <body>
     <div id="game"></div>
@@ -187,27 +187,17 @@
       <section class="menu-page" id="page-daily" hidden></section>
 
       <section class="menu-page" id="page-online" hidden>
-        <div>
-          <h2 class="online-head">Play online</h2>
-          <div id="online-rooms">
-            <div><b>Private room</b><small id="rooms-note"></small></div>
-            <button class="ui" id="make-room">Create a room</button>
-            <form id="room-form"><input id="room-field" spellcheck="false" autocomplete="off" autocapitalize="characters" placeholder="Room code" aria-label="Room code" /><button class="ui">Join</button></form>
-          </div>
-        </div>
+        <h2 class="online-head">Play online</h2>
         <div id="menu-status" role="status"></div>
-        <div id="online-now" role="status"></div>
+        <div class="choice" id="online-modes"><h3>Mode</h3><div class="segments mode-cards" id="pick-online-mode"></div></div>
+        <div class="go"><button class="ui primary big" id="play-online">Play now</button><div><p id="online-note" role="status"></p></div></div>
         <button id="online-rank" data-page="account" hidden></button>
-        <div id="online-choices" hidden>
-          <div class="choice"><h3>Mode</h3><div class="segments mode-cards" id="pick-online-mode"></div><p id="online-mode-text"></p></div>
-          <div class="choice"><h3>Map</h3><div class="map-cards" id="online-map-cards" role="radiogroup" aria-label="Map"></div></div>
+        <div id="online-rooms">
+          <div><b>Your own room</b><small id="rooms-note"></small></div>
+          <button class="ui" id="make-room">Create a room</button>
+          <form id="room-form"><input id="room-field" spellcheck="false" autocomplete="off" autocapitalize="characters" placeholder="Room code" aria-label="Room code" /><button class="ui">Join</button></form>
         </div>
-        <div class="choice-row">
-          <div class="choice" id="online-bots" hidden><h3>Bots</h3><div class="segments" id="pick-online-bots"></div></div>
-          <div class="choice" id="online-side"><h3>Your side</h3><div class="segments" id="pick-online-side"></div></div>
-          <div class="choice" id="online-length"><h3>First to</h3><div class="segments" id="pick-online-length"></div></div>
-        </div>
-        <div class="go"><button class="ui primary big" id="play-online">Join match</button><div><p id="online-note"></p><button class="ui" id="invite-online">Invite a friend</button><div class="invite-box" id="invite-online-box" hidden></div></div></div>
+        <div id="online-list"><h3>Open matches</h3><div id="online-matches"></div></div>
       </section>
 
       <section class="menu-page" id="page-room" hidden>
@@ -229,6 +219,7 @@
             <div class="go"><button class="ui primary big" id="room-start">Start match</button><p id="room-note"></p></div>
           </div>
           <div class="room-who">
+            <div class="choice" id="room-open"><h3>Who can join</h3><div class="segments" id="pick-room-open"></div></div>
             <div class="code"><h3>Room code</h3><b id="room-code"></b><button class="ui" id="room-invite">Copy the link for friends</button><div class="invite-box" id="room-invite-box" hidden></div></div>
             <div id="room-people"></div>
           </div>
@@ -258,6 +249,6 @@
     </div>
 
     <div id="loading"><div><h1>TOP<span>STRIKE</span></h1><i><u></u></i><p id="loading-text">Loading</p></div></div>
-    <script type="application/json" id="code-files">["assets/index-DSBK8OUR.js","assets/BitmapFont-ByVu_ZYn.js","assets/CanvasRenderer-C6Ry-gc_.js","assets/RenderTargetSystem-hvgYemqn.js","assets/WebGLRenderer-CSZq9G13.js","assets/WebGPURenderer-ney0SkLH.js","assets/browserAll-B_Dw4MbN.js","assets/getTexelRangeRects-CJVS86Th.js","assets/init-DjUZHARs.js","assets/looks-CbctsYZ8.js","assets/net-jrbrwRJ7.js","assets/webworkerAll-wwvJyfTG.js","assets/index-DyGisceJ.css"]</script>
+    <script type="application/json" id="code-files">["assets/index-DrmRvLYi.js","assets/BitmapFont-Dk4XQlZ_.js","assets/CanvasRenderer-B-jxC7sL.js","assets/RenderTargetSystem-D-nMV7je.js","assets/WebGLRenderer-OSUG5Nr7.js","assets/WebGPURenderer-BAgClzaO.js","assets/browserAll-DXrA7xrn.js","assets/getTexelRangeRects-B6jOGStX.js","assets/init-pV90hP_u.js","assets/looks-CbctsYZ8.js","assets/net-CFlulfhj.js","assets/webworkerAll-BoSChL6A.js","assets/index-DFgh4trB.css"]</script>
   </body>
 </html>
