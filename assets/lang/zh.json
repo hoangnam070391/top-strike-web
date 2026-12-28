@@ -1403,5 +1403,8 @@
 "Jetpack": "喷气背包",
 "Steel Wings": "钢铁之翼",
 "Zombies": "僵尸",
-"Coming soon": "即将推出"
+"Coming soon": "即将推出",
+"Hold your fire": "停止射击",
+"Hurt your team again and you are out": "再伤害队友就会被移出",
+"You hurt your own team too often. Come back in 10 minutes": "你伤害队友太多次了。请10分钟后再来"
 }
