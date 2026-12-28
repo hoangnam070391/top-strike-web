@@ -1369,5 +1369,9 @@
 "Won {0} times": "夺冠 {0} 次",
 "{0} tries so far": "已尝试 {0} 次",
 "{0} s": "{0} 秒",
-"This name is taken": "这个名字已被使用"
+"This name is taken": "这个名字已被使用",
+"Move the touch buttons": "调整触屏按钮",
+"Drag the buttons to your thumbs. Tap one to change its size": "把按钮拖到拇指的位置。点一下按钮可以改变大小",
+"Default places": "默认位置",
+"Size": "大小"
 }

@@ -1369,5 +1369,9 @@
 "Won {0} times": "Vô địch {0} lần",
 "{0} tries so far": "Đã thử {0} lần",
 "{0} s": "{0} giây",
-"This name is taken": "Tên này đã có người dùng"
+"This name is taken": "Tên này đã có người dùng",
+"Move the touch buttons": "Chỉnh vị trí nút bấm",
+"Drag the buttons to your thumbs. Tap one to change its size": "Kéo nút tới chỗ ngón cái. Chạm vào một nút để đổi cỡ",
+"Default places": "Vị trí mặc định",
+"Size": "Cỡ"
 }

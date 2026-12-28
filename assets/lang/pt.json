@@ -1369,5 +1369,9 @@
 "Won {0} times": "Vencida {0} vezes",
 "{0} tries so far": "{0} tentativas até agora",
 "{0} s": "{0} s",
-"This name is taken": "Este nome já existe"
+"This name is taken": "Este nome já existe",
+"Move the touch buttons": "Mover os botões de toque",
+"Drag the buttons to your thumbs. Tap one to change its size": "Arraste os botões até os polegares. Toque em um para mudar o tamanho",
+"Default places": "Posição padrão",
+"Size": "Tamanho"
 }

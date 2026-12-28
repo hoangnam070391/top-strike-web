@@ -1369,5 +1369,9 @@
 "Won {0} times": "{0}번 우승",
 "{0} tries so far": "지금까지 {0}번 도전",
 "{0} s": "{0}초",
-"This name is taken": "이미 사용 중인 이름입니다"
+"This name is taken": "이미 사용 중인 이름입니다",
+"Move the touch buttons": "터치 버튼 옮기기",
+"Drag the buttons to your thumbs. Tap one to change its size": "버튼을 엄지손가락 위치로 끌어 옮기세요. 누르면 크기를 바꿀 수 있습니다",
+"Default places": "기본 위치",
+"Size": "크기"
 }

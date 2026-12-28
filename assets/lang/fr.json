@@ -1369,5 +1369,9 @@
 "Won {0} times": "Gagnée {0} fois",
 "{0} tries so far": "{0} essais jusqu'ici",
 "{0} s": "{0} s",
-"This name is taken": "Ce nom est déjà pris"
+"This name is taken": "Ce nom est déjà pris",
+"Move the touch buttons": "Déplacer les boutons tactiles",
+"Drag the buttons to your thumbs. Tap one to change its size": "Fais glisser les boutons vers tes pouces. Touche un bouton pour changer sa taille",
+"Default places": "Places par défaut",
+"Size": "Taille"
 }

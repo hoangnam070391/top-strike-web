@@ -1369,5 +1369,9 @@
 "Won {0} times": "{0}回優勝",
 "{0} tries so far": "これまで{0}回挑戦",
 "{0} s": "{0} 秒",
-"This name is taken": "この名前は使われています"
+"This name is taken": "この名前は使われています",
+"Move the touch buttons": "タッチボタンを動かす",
+"Drag the buttons to your thumbs. Tap one to change its size": "ボタンを親指の位置へ動かそう。タップすると大きさを変えられる",
+"Default places": "最初の位置",
+"Size": "大きさ"
 }

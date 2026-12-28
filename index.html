@@ -14,8 +14,8 @@
     <link rel="manifest" href="app.webmanifest" />
     <title>TopStrike</title>
     <meta name="description" content="Free top-down tactical shooter in the browser. Plant or defuse the bomb, buy guns, play with friends or against bots. Nothing to install." />
-    <script type="module" crossorigin src="./assets/index-Bc5nqgMc.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BlbtkyGr.css">
+    <script type="module" crossorigin src="./assets/index-CDlYB9vK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CxoIYWop.css">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TopStrike">
@@ -40,11 +40,11 @@
     <link rel="preload" href="./assets/maps/lantern_card.webp?v=RDLIYpi0" as="image">
     <link rel="preload" href="./assets/maps/oasis.json?v=IcyF4QME" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/oasis_card.webp?v=GVW1TtsS" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-BT5z_V0I.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-BWOmgavA.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-CnPExfxE.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-BvdzF9ZK.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-C9P6AbJY.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-DerkUxfh.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-D3jpQ4Mh.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-CulQ4b7V.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-BKVqR5qu.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-DlceQ16x.js" crossorigin="">
   </head>
   <body>
     <noscript>TopStrike needs JavaScript. Please turn it on for this page.</noscript>
@@ -251,6 +251,15 @@
       <section class="menu-page" id="page-help" hidden></section>
     </div>
 
+    <div id="touch-places" hidden>
+      <div class="panel">
+        <p>Drag the buttons to your thumbs. Tap one to change its size</p>
+        <label><span>Size</span><input type="range" min="0.7" max="1.6" step="0.05" /></label>
+        <button class="ui" id="touch-default">Default places</button>
+        <button class="ui primary" id="touch-done">Done</button>
+      </div>
+    </div>
+
     <div id="settings" class="panel" hidden>
       <header><h2>Settings</h2>
         <nav><button data-tab="game">Game</button><button data-tab="crosshair">Crosshair</button><button data-tab="mouse">Mouse</button><button data-tab="sound">Sound</button><button data-tab="keys">Keys</button></nav>
@@ -260,10 +269,10 @@
       <div class="page" id="set-mouse"></div>
       <div class="page" id="set-sound"></div>
       <div class="page" id="set-keys"><div id="bindings"></div><div class="key-foot"><button class="ui quiet" id="reset-keys">Default keys</button><span id="key-note" role="status"></span></div></div>
-      <footer><button class="ui primary" id="close-settings">Done</button></footer>
+      <footer><button class="ui" id="place-touch">Move the touch buttons</button><button class="ui primary" id="close-settings">Done</button></footer>
     </div>
 
     <div id="loading"><div><h1>TOP<span>STRIKE</span></h1><i><u></u></i><p id="loading-text">Loading</p></div></div>
-    <script type="application/json" id="code-files">["assets/index-Bc5nqgMc.js","assets/BitmapFont-KMUTAjDX.js","assets/CanvasRenderer-CcUS3HvZ.js","assets/RenderTargetSystem-CnPExfxE.js","assets/WebGLRenderer-BT5z_V0I.js","assets/WebGPURenderer-BtRh4bJn.js","assets/browserAll-BvdzF9ZK.js","assets/getTexelRangeRects-BWOmgavA.js","assets/init-C9P6AbJY.js","assets/looks-CbctsYZ8.js","assets/net-D2xHBv01.js","assets/webworkerAll-D1jqIWwX.js","assets/index-BlbtkyGr.css"]</script>
+    <script type="application/json" id="code-files">["assets/index-CDlYB9vK.js","assets/BitmapFont-C-NFkCXe.js","assets/CanvasRenderer-Dmt-SSh4.js","assets/RenderTargetSystem-CulQ4b7V.js","assets/WebGLRenderer-DerkUxfh.js","assets/WebGPURenderer-WmGOUcOq.js","assets/browserAll-BKVqR5qu.js","assets/getTexelRangeRects-D3jpQ4Mh.js","assets/init-DlceQ16x.js","assets/looks-CbctsYZ8.js","assets/net-CaxxHXuB.js","assets/webworkerAll-CdjeEK_T.js","assets/index-CxoIYWop.css"]</script>
   </body>
 </html>
