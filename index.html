@@ -14,8 +14,8 @@
     <link rel="manifest" href="app.webmanifest" />
     <title>TopStrike</title>
     <meta name="description" content="Free top-down tactical shooter in the browser. Plant or defuse the bomb, buy guns, play with friends or against bots. Nothing to install." />
-    <script type="module" crossorigin src="./assets/index-BUhTFfZd.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CFhVZsOj.css">
+    <script type="module" crossorigin src="./assets/index-1vt6NuwO.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Ci7IZnxx.css">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TopStrike">
@@ -40,11 +40,11 @@
     <link rel="preload" href="./assets/maps/lantern_card.webp?v=RDLIYpi0" as="image">
     <link rel="preload" href="./assets/maps/oasis.json?v=IcyF4QME" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/oasis_card.webp?v=GVW1TtsS" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-Citmd1Iz.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-5YfkKC4o.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-BgihYz7D.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-DqFqgf3W.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-B0OfD0FD.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-DTAi8yJs.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-kF0XmWBI.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-BPUsPs0Y.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-DRwz6ZYp.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-CyKkiQE7.js" crossorigin="">
   </head>
   <body>
     <noscript>TopStrike needs JavaScript. Please turn it on for this page.</noscript>
@@ -147,54 +147,53 @@
     <ul id="voices" role="status" hidden></ul>
 
     <div id="main-menu">
+      <div class="behind"></div>
       <div class="shade"></div>
-      <div class="corner"><button id="menu-feedback" class="ui" hidden>Feedback</button><button class="ui fullscreen" aria-label="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>Full screen</span></button><button id="language" class="ui" aria-label="Language"></button></div>
-      <div class="menu-rail">
-        <h1>TOP<span>STRIKE</span></h1>
-        <p class="tagline">Top-down tactical shooter</p>
+      <header id="menu-top">
+        <button id="menu-back" data-page="play" aria-label="Back" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <h1 translate="no">TOP<span>STRIKE</span></h1>
         <nav>
-          <button data-page="practice">Play vs bots</button>
-          <button data-page="campaign">Campaign<em id="campaign-tag"></em></button>
-          <button data-page="cup">Tournament<em id="cup-tag"></em></button>
-          <button data-page="daily">Challenge<span> of the day</span><em id="daily-tag"></em></button>
-          <button data-page="range">Practice range</button>
-          <button data-page="online">Play online</button>
-          <button data-page="career">Career<em id="career-tag"></em></button>
-          <button data-page="account">Account</button>
-          <button data-page="help">How to play</button>
-          <button id="menu-settings">Settings</button>
-          <button id="install" hidden>Install the game</button>
-          <button class="quit" hidden>Quit</button>
+          <button data-page="play">Play</button>
+          <button data-page="gear">Gear<em id="career-tag"></em></button>
+          <button data-page="career">Career</button>
         </nav>
-        <button id="in-room" data-page="online" hidden><b>You are in a room</b>Playing alone leaves it. Back to the room</button>
-        <div id="today"></div>
+        <button id="in-room" data-page="online" hidden>You are in a room</button>
+        <button id="today" data-page="career" aria-label="Today's goals"></button>
         <div id="player">
-          <div id="player-badge"></div>
+          <button id="player-badge" data-page="career" aria-label="Career"></button>
           <label class="name"><span>Your name</span><input id="nickname" maxlength="16" spellcheck="false" autocomplete="off" /></label>
           <div id="name-taken" role="status" hidden><span>This name is taken</span><button class="ui" translate="no"></button></div>
           <div id="player-rank"></div>
-          <div id="player-next"></div>
         </div>
-      </div>
+        <div class="corner">
+          <button id="install" class="ui" hidden>Install the game</button>
+          <button id="menu-feedback" class="icon" aria-label="Feedback" title="Feedback" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4.5 3.5V16H4z"/></svg></button>
+          <button id="language" class="ui" aria-label="Language"></button>
+          <button class="icon fullscreen" aria-label="Full screen" title="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
+          <button class="icon" data-page="help" aria-label="How to play" title="How to play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 9a3.5 3.5 0 1 1 5 3.2c-1 .5-1.5 1.2-1.5 2.3M12 18v.1"/></svg></button>
+          <button id="menu-settings" class="icon" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg></button>
+          <button class="icon quit" aria-label="Quit" title="Quit" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v8M7 6.5a7.5 7.5 0 1 0 10 0"/></svg></button>
+        </div>
+      </header>
 
-      <section class="menu-page" id="page-practice">
-        <div class="choice"><h3>Mode</h3><div class="segments mode-cards" id="pick-mode"></div><p id="mode-text"></p></div>
-        <div class="one-place">
-          <div id="ladder"></div>
-          <div id="match-choices">
-            <div class="choice"><h3>Map</h3><div class="map-cards" id="map-cards" role="radiogroup" aria-label="Map"></div></div>
-            <div>
-              <div class="choice-row">
-                <div class="choice"><h3>Bots</h3><div class="segments" id="pick-bots"></div></div>
-                <div class="choice" id="side-choice"><h3>Your side</h3><div class="segments" id="pick-side"></div></div>
-                <div class="choice" id="length-choice"><h3>First to</h3><div class="segments" id="pick-length"></div></div>
+      <section class="menu-page deck-page" id="page-practice">
+        <div class="deck">
+          <div class="segments mode-cards" id="pick-mode" aria-label="Mode"></div>
+          <div class="deck-body">
+            <p id="mode-text"></p>
+            <div class="one-place">
+              <div id="ladder"></div>
+              <div id="match-choices">
+                <div class="map-cards" id="map-cards" role="radiogroup" aria-label="Map"></div>
+                <div class="options">
+                  <details name="option"><summary><small>Bots</small><b></b></summary><div><div class="segments" id="pick-bots" aria-label="Bots"></div><p id="bots-text"></p></div></details>
+                  <details name="option" id="side-choice"><summary><small>Your side</small><b></b></summary><div><div class="segments" id="pick-side" aria-label="Your side"></div></div></details>
+                  <details name="option" id="length-choice"><summary><small>First to</small><b></b></summary><div><div class="segments" id="pick-length" aria-label="First to"></div><p id="play-note"></p></div></details>
+                </div>
               </div>
-              <p id="bots-text"></p>
             </div>
           </div>
         </div>
-        <div class="go"><button class="ui primary big" id="play-offline">Play</button><p id="play-note"></p></div>
-        <div class="strips"><button id="campaign-strip"></button><button id="cup-strip"></button><button id="daily-strip"></button></div>
       </section>
 
       <section class="menu-page" id="page-campaign" hidden></section>
@@ -202,17 +201,20 @@
       <section class="menu-page" id="page-daily" hidden></section>
       <section class="menu-page" id="page-range" hidden></section>
 
-      <section class="menu-page" id="page-online" hidden>
-        <h2 class="online-head">Play online</h2>
-        <div class="choice" id="online-modes"><h3>Mode</h3><div class="segments mode-cards" id="pick-online-mode"></div></div>
-        <div class="go"><button class="ui primary big" id="play-online">Play now</button><div><p id="online-note" role="status"></p><div id="menu-status" role="status"></div></div></div>
-        <button id="online-rank" data-page="account" hidden></button>
-        <div id="online-rooms">
-          <div><b>Your own room</b><small id="rooms-note"></small></div>
-          <button class="ui" id="make-room">Create a room</button>
-          <form id="room-form"><input id="room-field" spellcheck="false" autocomplete="off" autocapitalize="characters" placeholder="Room code" aria-label="Room code" /><button class="ui">Join</button></form>
+      <section class="menu-page deck-page" id="page-online" hidden>
+        <div class="deck" id="online-modes">
+          <div class="segments mode-cards" id="pick-online-mode" aria-label="Mode"></div>
+          <div class="deck-body"><p id="online-text"></p><p id="online-note" role="status"></p><div id="menu-status" role="status"></div></div>
         </div>
-        <div id="online-list"><h3>Open matches</h3><div id="online-matches"></div></div>
+        <div class="lobby">
+          <div id="online-list"><h3>Open matches</h3><div id="online-matches"></div></div>
+          <button id="online-rank" data-page="account" hidden></button>
+          <div id="online-rooms">
+            <div><b>Your own room</b><small id="rooms-note"></small></div>
+            <button class="ui" id="make-room">Create a room</button>
+            <form id="room-form"><input id="room-field" spellcheck="false" autocomplete="off" autocapitalize="characters" placeholder="Room code" aria-label="Room code" /><button class="ui">Join</button></form>
+          </div>
+        </div>
       </section>
 
       <section class="menu-page" id="page-room" hidden>
@@ -249,6 +251,15 @@
       <section class="menu-page" id="page-career" hidden></section>
       <section class="menu-page" id="page-account" hidden></section>
       <section class="menu-page" id="page-help" hidden></section>
+
+      <footer id="menu-foot">
+        <div class="tiles">
+          <button id="campaign-strip" data-page="campaign"></button><button id="cup-strip" data-page="cup"></button><button id="daily-strip" data-page="daily"></button>
+          <button id="range-strip" data-page="range"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21v-6l-1-5 3-3h6l3 3-1 5v6"/><circle cx="12" cy="4" r="2"/><circle cx="12" cy="12" r="1.6"/></svg><span class="what"><b>Practice range</b><small>Every gun is free</small></span></button>
+        </div>
+        <div class="versus"><button data-page="practice">With bots</button><button data-page="online">Online</button></div>
+        <button class="ui primary big" id="play-offline">Play</button><button class="ui primary big" id="play-online" hidden>Play now</button>
+      </footer>
     </div>
 
     <div id="touch-places" hidden>
@@ -272,7 +283,7 @@
       <footer><button class="ui" id="place-touch">Move the touch buttons</button><button class="ui primary" id="close-settings">Done</button></footer>
     </div>
 
-    <div id="loading"><div><h1>TOP<span>STRIKE</span></h1><i><u></u></i><p id="loading-text">Loading</p></div></div>
-    <script type="application/json" id="code-files">["assets/index-BUhTFfZd.js","assets/BitmapFont-uHPKDfbc.js","assets/CanvasRenderer-CIe5pGhy.js","assets/RenderTargetSystem-BgihYz7D.js","assets/WebGLRenderer-Citmd1Iz.js","assets/WebGPURenderer-DG6SU-03.js","assets/browserAll-DqFqgf3W.js","assets/getTexelRangeRects-5YfkKC4o.js","assets/init-B0OfD0FD.js","assets/looks-BZnztysG.js","assets/net-CfkicoF5.js","assets/webworkerAll-DXWYgYUT.js","assets/index-CFhVZsOj.css","assets/paint_worker-CLghP9tW.js"]</script>
+    <div id="loading"><div><h1 translate="no">TOP<span>STRIKE</span></h1><i><u></u></i><p id="loading-text">Loading</p></div></div>
+    <script type="application/json" id="code-files">["assets/index-1vt6NuwO.js","assets/BitmapFont-29tS1_HD.js","assets/CanvasRenderer-KN2b7XPn.js","assets/RenderTargetSystem-BPUsPs0Y.js","assets/WebGLRenderer-DTAi8yJs.js","assets/WebGPURenderer-rXaBivW3.js","assets/browserAll-DRwz6ZYp.js","assets/getTexelRangeRects-kF0XmWBI.js","assets/init-CyKkiQE7.js","assets/looks-BZnztysG.js","assets/net-CK1pZivO.js","assets/webworkerAll-2IfuznEu.js","assets/index-Ci7IZnxx.css","assets/paint_worker-CLghP9tW.js"]</script>
   </body>
 </html>
