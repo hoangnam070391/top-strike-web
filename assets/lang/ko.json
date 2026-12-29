@@ -1,4 +1,8 @@
 {
+"You hurt your own team too often. Public matches are closed for you, {0} minutes left": "아군을 너무 자주 공격했습니다. 공개 매치 참가가 제한되었습니다. {0}분 남음",
+"Do it again and you are out of public matches for 10 minutes": "한 번 더 하면 10분 동안 공개 매치에 참가할 수 없습니다",
+"Last warning": "마지막 경고",
+"You are hurting your own team": "아군을 공격하고 있습니다",
 "Waiting for a place there": "자리를 기다리는 중",
 "Changing team next round": "다음 라운드에 팀 변경",
 "They are far ahead: no change": "상대가 크게 앞서 있어 불가",
@@ -1413,9 +1417,6 @@
 "Steel Wings": "강철 날개",
 "Zombies": "좀비",
 "Coming soon": "곧 공개",
-"Hold your fire": "사격 중지",
-"Hurt your team again and you are out": "팀을 또 다치게 하면 퇴장됩니다",
-"You hurt your own team too often. Come back in 10 minutes": "우리 팀을 너무 많이 다치게 했습니다. 10분 뒤에 다시 오세요",
 "Down, from {0}": "당했다, {0} 쪽이다",
 "Down. Hit him for {0}": "당했다. 피해 {0} 줬어",
 "Last one, {0}": "하나 남았다, {0}",

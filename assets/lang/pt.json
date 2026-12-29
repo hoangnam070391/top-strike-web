@@ -1,4 +1,8 @@
 {
+"You hurt your own team too often. Public matches are closed for you, {0} minutes left": "Você feriu demais sua equipe. As partidas públicas estão fechadas para você, faltam {0} minutos",
+"Do it again and you are out of public matches for 10 minutes": "Mais uma vez e você fica fora das partidas públicas por 10 minutos",
+"Last warning": "Último aviso",
+"You are hurting your own team": "Você está ferindo sua própria equipe",
 "Waiting for a place there": "Esperando um lugar lá",
 "Changing team next round": "Muda na próxima rodada",
 "They are far ahead: no change": "Eles estão bem à frente: não dá",
@@ -1413,9 +1417,6 @@
 "Steel Wings": "Asas de aço",
 "Zombies": "Zumbis",
 "Coming soon": "Em breve",
-"Hold your fire": "Cessar fogo",
-"Hurt your team again and you are out": "Se ferir sua equipe de novo, você está fora",
-"You hurt your own team too often. Come back in 10 minutes": "Você feriu demais a própria equipe. Volte em 10 minutos",
 "Down, from {0}": "Caí, vindo de {0}",
 "Down. Hit him for {0}": "Caí. Tirei {0} dele",
 "Last one, {0}": "Falta um, {0}",

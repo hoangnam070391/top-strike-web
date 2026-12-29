@@ -1,4 +1,8 @@
 {
+"You hurt your own team too often. Public matches are closed for you, {0} minutes left": "你伤害队友次数过多。公开比赛已对你关闭，还剩{0}分钟",
+"Do it again and you are out of public matches for 10 minutes": "再犯将被禁止进入公开比赛10分钟",
+"Last warning": "最后警告",
+"You are hurting your own team": "你在伤害自己的队友",
 "Waiting for a place there": "正在等待空位",
 "Changing team next round": "下一回合换队",
 "They are far ahead: no change": "对方大幅领先：不能换队",
@@ -1413,9 +1417,6 @@
 "Steel Wings": "钢铁之翼",
 "Zombies": "僵尸",
 "Coming soon": "即将推出",
-"Hold your fire": "停止射击",
-"Hurt your team again and you are out": "再伤害队友就会被移出",
-"You hurt your own team too often. Come back in 10 minutes": "你伤害队友太多次了。请10分钟后再来",
 "Down, from {0}": "我倒了，来自 {0}",
 "Down. Hit him for {0}": "我倒了。打掉他 {0} 血",
 "Last one, {0}": "最后一个，{0}",

@@ -1,4 +1,8 @@
 {
+"You hurt your own team too often. Public matches are closed for you, {0} minutes left": "Bạn bắn đồng đội quá nhiều. Bạn bị cấm vào trận công khai, còn {0} phút",
+"Do it again and you are out of public matches for 10 minutes": "Bắn nữa là bạn bị cấm vào trận công khai 10 phút",
+"Last warning": "Cảnh báo cuối cùng",
+"You are hurting your own team": "Bạn đang bắn đồng đội",
 "Waiting for a place there": "Đang chờ chỗ bên đó",
 "Changing team next round": "Đổi đội vào hiệp sau",
 "They are far ahead: no change": "Bên đó đang dẫn xa: chưa đổi được",
@@ -1413,9 +1417,6 @@
 "Steel Wings": "Đôi cánh thép",
 "Zombies": "Zombie",
 "Coming soon": "Sắp ra mắt",
-"Hold your fire": "Ngừng bắn",
-"Hurt your team again and you are out": "Bắn đồng đội nữa là bạn bị loại",
-"You hurt your own team too often. Come back in 10 minutes": "Bạn bắn đồng đội quá nhiều. 10 phút nữa hãy quay lại",
 "Down, from {0}": "Tôi gục rồi, bị bắn từ {0}",
 "Down. Hit him for {0}": "Tôi gục rồi. Đã bắn nó mất {0} máu",
 "Last one, {0}": "Còn một tên, ở {0}",

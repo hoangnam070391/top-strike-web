@@ -1,4 +1,8 @@
 {
+"You hurt your own team too often. Public matches are closed for you, {0} minutes left": "Kamu terlalu sering melukai timmu. Pertandingan publik ditutup untukmu, sisa {0} menit",
+"Do it again and you are out of public matches for 10 minutes": "Sekali lagi dan kamu dilarang masuk pertandingan publik selama 10 menit",
+"Last warning": "Peringatan terakhir",
+"You are hurting your own team": "Kamu melukai timmu sendiri",
 "Waiting for a place there": "Menunggu tempat di sana",
 "Changing team next round": "Pindah tim ronde berikutnya",
 "They are far ahead: no change": "Mereka unggul jauh: tidak bisa",
@@ -1413,9 +1417,6 @@
 "Steel Wings": "Sayap Baja",
 "Zombies": "Zombi",
 "Coming soon": "Segera hadir",
-"Hold your fire": "Tahan tembakan",
-"Hurt your team again and you are out": "Lukai timmu lagi dan kamu dikeluarkan",
-"You hurt your own team too often. Come back in 10 minutes": "Kamu terlalu sering melukai timmu sendiri. Kembali 10 menit lagi",
 "Down, from {0}": "Aku tumbang, dari {0}",
 "Down. Hit him for {0}": "Aku tumbang. Kukenai dia {0}",
 "Last one, {0}": "Tinggal satu, {0}",

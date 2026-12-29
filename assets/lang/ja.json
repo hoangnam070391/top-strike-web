@@ -1,4 +1,8 @@
 {
+"You hurt your own team too often. Public matches are closed for you, {0} minutes left": "味方を傷つけすぎました。公開マッチに参加できません。残り{0}分",
+"Do it again and you are out of public matches for 10 minutes": "もう一度やると10分間公開マッチに参加できません",
+"Last warning": "最後の警告",
+"You are hurting your own team": "味方を傷つけています",
 "Waiting for a place there": "空きを待っています",
 "Changing team next round": "次のラウンドで変わります",
 "They are far ahead: no change": "相手が大きくリード中：変更不可",
@@ -1413,9 +1417,6 @@
 "Steel Wings": "鋼の翼",
 "Zombies": "ゾンビ",
 "Coming soon": "近日登場",
-"Hold your fire": "撃つな",
-"Hurt your team again and you are out": "もう一度味方を傷つけると退場です",
-"You hurt your own team too often. Come back in 10 minutes": "味方を傷つけすぎました。10分後にまた来てください",
 "Down, from {0}": "やられた、{0} からだ",
 "Down. Hit him for {0}": "やられた。{0} 与えた",
 "Last one, {0}": "あと1人、{0}",

@@ -1,4 +1,8 @@
 {
+"You hurt your own team too often. Public matches are closed for you, {0} minutes left": "Ты слишком часто ранил свою команду. Публичные матчи закрыты для тебя, осталось {0} мин.",
+"Do it again and you are out of public matches for 10 minutes": "Ещё раз — и публичные матчи закрыты для тебя на 10 минут",
+"Last warning": "Последнее предупреждение",
+"You are hurting your own team": "Ты ранишь свою команду",
 "Waiting for a place there": "Ждём место там",
 "Changing team next round": "Смена в следующем раунде",
 "They are far ahead: no change": "Они далеко впереди: нельзя",
@@ -1413,9 +1417,6 @@
 "Steel Wings": "Стальные крылья",
 "Zombies": "Зомби",
 "Coming soon": "Скоро",
-"Hold your fire": "Не стреляй",
-"Hurt your team again and you are out": "Ещё раз ранишь своих — и ты вылетишь",
-"You hurt your own team too often. Come back in 10 minutes": "Вы слишком часто ранили свою команду. Возвращайтесь через 10 минут",
 "Down, from {0}": "Я убит, стреляли от {0}",
 "Down. Hit him for {0}": "Я убит. Снял с него {0}",
 "Last one, {0}": "Остался один, {0}",
