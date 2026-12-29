@@ -14,8 +14,8 @@
     <link rel="manifest" href="app.webmanifest" />
     <title>TopStrike</title>
     <meta name="description" content="Free top-down tactical shooter in the browser. Plant or defuse the bomb, buy guns, play with friends or against bots. Nothing to install." />
-    <script type="module" crossorigin src="./assets/index-CsRKsFaw.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-nhUEzCvr.css">
+    <script type="module" crossorigin src="./assets/index-B6hgSdW6.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CUwF7q6f.css">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TopStrike">
@@ -40,11 +40,11 @@
     <link rel="preload" href="./assets/maps/lantern_card.webp?v=RDLIYpi0" as="image">
     <link rel="preload" href="./assets/maps/oasis.json?v=IcyF4QME" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/oasis_card.webp?v=GVW1TtsS" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-BQ888Yl4.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-DzlDv3Vp.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-CGw0DKJp.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-BG2bwYJk.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-C4ICXKlz.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-DL9CZ9oV.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-gCaZiEAc.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-D0QeLu4O.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-Cnym_0Cl.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-CnBuUUA1.js" crossorigin="">
   </head>
   <body>
     <noscript>TopStrike needs JavaScript. Please turn it on for this page.</noscript>
@@ -213,29 +213,15 @@
       </section>
 
       <section class="menu-page" id="page-room" hidden>
-        <div class="room-head"><h2 id="room-title"></h2><button class="ui" id="room-leave">Leave the room</button></div>
+        <div class="room-head"><h2 id="room-title"></h2><p id="room-for"></p><button class="ui" id="room-leave">Leave the room</button></div>
         <div class="room">
-          <div class="room-play">
-            <div id="room-plan" hidden></div>
-            <div id="room-choices">
-              <div>
-                <div class="choice"><h3>Mode</h3><div class="segments" id="pick-room-mode"></div></div>
-                <p id="room-mode-text"></p>
-              </div>
-              <div class="choice"><h3>Map</h3><div class="map-cards" id="room-map-cards" role="radiogroup" aria-label="Map"></div></div>
-              <div class="choice-row">
-                <div class="choice"><h3>Bots</h3><div class="segments" id="pick-room-bots"></div></div>
-                <div class="choice" id="room-length"><h3>First to</h3><div class="segments" id="pick-room-length"></div></div>
-              </div>
-            </div>
-          </div>
+          <div id="room-people"></div>
           <div class="room-who">
-            <div class="choice" id="room-open"><h3>Who can join</h3><div class="segments" id="pick-room-open"></div></div>
-            <div class="code"><h3>Room code</h3><b id="room-code"></b><button class="ui" id="room-invite">Copy the link for friends</button><div class="invite-box" id="room-invite-box" hidden></div></div>
-            <div id="room-people"></div>
+            <div class="code"><h3>Room code</h3><b id="room-code"></b><button class="ui" id="room-invite">Copy link</button><div class="invite-box" id="room-invite-box" hidden></div></div>
+            <div id="room-friends"></div>
           </div>
         </div>
-        <div class="go"><p id="room-note"></p><button class="ui primary big" id="room-start">Start match</button></div>
+        <div class="go"><div id="room-plan"></div><button class="ui" id="room-change">Change</button><button class="ui primary big" id="room-start">Start match</button></div>
       </section>
 
       <section class="menu-page" id="page-invited" hidden>
@@ -262,6 +248,17 @@
     </div>
 
     <div id="friend-call" class="panel" role="status" hidden></div>
+    <dialog id="room-window" class="panel"><header><h2>Match settings</h2><button class="ui primary" data-close>Done</button></header>
+      <div id="room-choices">
+        <div class="choice"><h3>Mode</h3><div class="segments" id="pick-room-mode"></div><p id="room-mode-text"></p></div>
+        <div class="choice"><h3>Map</h3><div class="map-cards" id="room-map-cards" role="radiogroup" aria-label="Map"></div></div>
+        <div class="choice"><h3>Bots</h3><div class="segments" id="pick-room-bots"></div></div>
+        <div class="choice-row">
+          <div class="choice" id="room-open"><h3>Who can join</h3><div class="segments" id="pick-room-open"></div></div>
+          <div class="choice" id="room-length"><h3>First to</h3><div class="segments" id="pick-room-length"></div></div>
+        </div>
+      </div>
+    </dialog>
     <dialog id="friends-window" class="panel"><header><h2>Friends</h2><button class="ui quiet" data-close>Close</button></header><div></div></dialog>
 
     <div id="touch-places" hidden>
@@ -291,6 +288,6 @@
     </div>
 
     <div id="loading"><div><h1 translate="no">TOP<span>STRIKE</span></h1><i><u></u></i><p id="loading-text">Loading</p></div></div>
-    <script type="application/json" id="code-files">["assets/index-CsRKsFaw.js","assets/BitmapFont-G5CrNRjp.js","assets/CanvasRenderer-BfL92TsY.js","assets/RenderTargetSystem-CGw0DKJp.js","assets/WebGLRenderer-BQ888Yl4.js","assets/WebGPURenderer-DlVSkJGt.js","assets/browserAll-BG2bwYJk.js","assets/getTexelRangeRects-DzlDv3Vp.js","assets/init-C4ICXKlz.js","assets/looks-BZnztysG.js","assets/net-CpGwSs2a.js","assets/webworkerAll-DahOvwP2.js","assets/index-nhUEzCvr.css","assets/paint_worker-CLghP9tW.js"]</script>
+    <script type="application/json" id="code-files">["assets/index-B6hgSdW6.js","assets/BitmapFont-sG0rZlR7.js","assets/CanvasRenderer-lq5QlyMj.js","assets/RenderTargetSystem-D0QeLu4O.js","assets/WebGLRenderer-DL9CZ9oV.js","assets/WebGPURenderer-QY5bRt2F.js","assets/browserAll-Cnym_0Cl.js","assets/getTexelRangeRects-gCaZiEAc.js","assets/init-CnBuUUA1.js","assets/looks-BZnztysG.js","assets/net-hH-aatmy.js","assets/webworkerAll-SYWaH7QX.js","assets/index-CUwF7q6f.css","assets/paint_worker-CLghP9tW.js"]</script>
   </body>
 </html>
