@@ -14,8 +14,8 @@
     <link rel="manifest" href="app.webmanifest" />
     <title>TopStrike</title>
     <meta name="description" content="Free top-down tactical shooter in the browser. Plant or defuse the bomb, buy guns, play with friends or against bots. Nothing to install." />
-    <script type="module" crossorigin src="./assets/index-1XXEva6x.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C1CtcQX_.css">
+    <script type="module" crossorigin src="./assets/index-BWeMCzN2.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CldRD3JU.css">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TopStrike">
@@ -40,11 +40,11 @@
     <link rel="preload" href="./assets/maps/lantern_card.webp?v=RDLIYpi0" as="image">
     <link rel="preload" href="./assets/maps/oasis.json?v=IcyF4QME" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/oasis_card.webp?v=GVW1TtsS" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-Cwir9aK1.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-XuMrU5Tz.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-C5wePjBT.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-Bw2gME2c.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-BUALoH9e.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-BR1erpI4.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-KwXOv_1n.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-CuFY4M7h.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-CgsFFOfq.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-CnDwYIkc.js" crossorigin="">
   </head>
   <body>
     <noscript>TopStrike needs JavaScript. Please turn it on for this page.</noscript>
@@ -157,12 +157,7 @@
         </nav>
         <button id="in-room" data-page="online" hidden>You are in a room</button>
         <button id="today" data-page="career" aria-label="Today's goals"></button>
-        <div id="player">
-          <button id="player-badge" data-page="career" aria-label="Career"></button>
-          <label class="name"><span>Your name</span><input id="nickname" maxlength="16" spellcheck="false" autocomplete="off" /></label>
-          <div id="name-taken" role="status" hidden><span>This name is taken</span><button class="ui" translate="no"></button></div>
-          <div id="player-rank"></div>
-        </div>
+        <button id="player" data-page="account" aria-label="Account" title="Account"><span id="player-badge"></span><b id="player-name" translate="no"></b><small id="player-state"></small><span id="player-rank"></span></button>
         <div class="corner">
           <button id="install" class="ui" hidden>Install the game</button>
           <button id="menu-feedback" class="icon" aria-label="Feedback" title="Feedback" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4.5 3.5V16H4z"/></svg><span>Feedback</span></button>
@@ -206,7 +201,7 @@
         </div>
         <div class="lobby">
           <div id="online-list"><h3>Open matches</h3><div id="online-matches"></div></div>
-          <button id="online-rank" data-page="account" hidden></button>
+          <button id="online-rank" data-page="career" hidden></button>
           <div id="online-rooms">
             <div><b>Your own room</b><small id="rooms-note"></small></div>
             <button class="ui" id="make-room">Create a room</button>
@@ -288,6 +283,6 @@
     </div>
 
     <div id="loading"><div><h1 translate="no">TOP<span>STRIKE</span></h1><i><u></u></i><p id="loading-text">Loading</p></div></div>
-    <script type="application/json" id="code-files">["assets/index-1XXEva6x.js","assets/BitmapFont-C8Qh2JsW.js","assets/CanvasRenderer-CfATya8Q.js","assets/RenderTargetSystem-C5wePjBT.js","assets/WebGLRenderer-Cwir9aK1.js","assets/WebGPURenderer-DME4Wu08.js","assets/browserAll-Bw2gME2c.js","assets/getTexelRangeRects-XuMrU5Tz.js","assets/init-BUALoH9e.js","assets/looks-BZnztysG.js","assets/net-PZ7kspe5.js","assets/webworkerAll-C7dSNJ1d.js","assets/index-C1CtcQX_.css","assets/paint_worker-CLghP9tW.js"]</script>
+    <script type="application/json" id="code-files">["assets/index-BWeMCzN2.js","assets/BitmapFont-BH4ntOsL.js","assets/CanvasRenderer-CEQRKrNf.js","assets/RenderTargetSystem-CuFY4M7h.js","assets/WebGLRenderer-BR1erpI4.js","assets/WebGPURenderer-B441UC34.js","assets/browserAll-CgsFFOfq.js","assets/getTexelRangeRects-KwXOv_1n.js","assets/init-CnDwYIkc.js","assets/looks-BZnztysG.js","assets/net-Db1K0xDz.js","assets/webworkerAll-9-56nn_m.js","assets/index-CldRD3JU.css","assets/paint_worker-CLghP9tW.js"]</script>
   </body>
 </html>
