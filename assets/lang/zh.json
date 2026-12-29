@@ -1,4 +1,8 @@
 {
+"Waiting for a place there": "正在等待空位",
+"Changing team next round": "下一回合换队",
+"They are far ahead: no change": "对方大幅领先：不能换队",
+"Change team": "换队",
 "Play for the retake": "打回防",
 "Day {0} in a row: +{1} points": "连续第{0}天：+{1}分",
 "Playing online now": "当前在线人数",
