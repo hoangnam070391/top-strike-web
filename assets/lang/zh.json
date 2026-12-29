@@ -1443,5 +1443,9 @@
 "Left thumb": "左拇指",
 "Right thumb": "右拇指",
 "Hold to fire, drag to aim": "按住开火，拖动瞄准",
-"With a grenade: drag, then let go to throw": "拿手雷时：拖动后松开投掷"
+"With a grenade: drag, then let go to throw": "拿手雷时：拖动后松开投掷",
+"Add a picture": "添加图片",
+"Remove": "移除",
+"This picture can't be opened": "无法打开这张图片",
+"It did not arrive. Please try again": "发送失败，请重试"
 }

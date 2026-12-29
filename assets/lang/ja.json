@@ -1443,5 +1443,9 @@
 "Left thumb": "左の親指",
 "Right thumb": "右の親指",
 "Hold to fire, drag to aim": "長押しで射撃、ドラッグで照準",
-"With a grenade: drag, then let go to throw": "グレネード：ドラッグして離すと投げる"
+"With a grenade: drag, then let go to throw": "グレネード：ドラッグして離すと投げる",
+"Add a picture": "画像を追加",
+"Remove": "削除",
+"This picture can't be opened": "この画像は開けません",
+"It did not arrive. Please try again": "送信できませんでした。もう一度お試しください"
 }

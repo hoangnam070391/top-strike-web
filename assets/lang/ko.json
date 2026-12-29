@@ -1443,5 +1443,9 @@
 "Left thumb": "왼손 엄지",
 "Right thumb": "오른손 엄지",
 "Hold to fire, drag to aim": "누르면 발사, 끌면 조준",
-"With a grenade: drag, then let go to throw": "수류탄: 끌었다가 놓으면 던짐"
+"With a grenade: drag, then let go to throw": "수류탄: 끌었다가 놓으면 던짐",
+"Add a picture": "이미지 추가",
+"Remove": "삭제",
+"This picture can't be opened": "이 이미지를 열 수 없습니다",
+"It did not arrive. Please try again": "전송되지 않았습니다. 다시 시도해 주세요"
 }

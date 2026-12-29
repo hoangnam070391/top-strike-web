@@ -1443,5 +1443,9 @@
 "Left thumb": "Pouce gauche",
 "Right thumb": "Pouce droit",
 "Hold to fire, drag to aim": "Maintenir pour tirer, glisser pour viser",
-"With a grenade: drag, then let go to throw": "Avec une grenade : glisser puis relâcher pour lancer"
+"With a grenade: drag, then let go to throw": "Avec une grenade : glisser puis relâcher pour lancer",
+"Add a picture": "Ajouter une image",
+"Remove": "Retirer",
+"This picture can't be opened": "Impossible d'ouvrir cette image",
+"It did not arrive. Please try again": "L'envoi a échoué. Réessaie"
 }
