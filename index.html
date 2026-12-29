@@ -14,8 +14,8 @@
     <link rel="manifest" href="app.webmanifest" />
     <title>TopStrike</title>
     <meta name="description" content="Free top-down tactical shooter in the browser. Plant or defuse the bomb, buy guns, play with friends or against bots. Nothing to install." />
-    <script type="module" crossorigin src="./assets/index-B_GxO8Jc.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-L8V0VB0V.css">
+    <script type="module" crossorigin src="./assets/index-Dbv_MbFN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BFtCjoX6.css">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TopStrike">
@@ -40,11 +40,11 @@
     <link rel="preload" href="./assets/maps/lantern_card.webp?v=RDLIYpi0" as="image">
     <link rel="preload" href="./assets/maps/oasis.json?v=IcyF4QME" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/oasis_card.webp?v=GVW1TtsS" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-CM5UjdHs.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-BihFjBgD.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-ao9PCmpD.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-ROdJaoOl.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-BEx8v772.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-Cmxis40K.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-C2_fbcjQ.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-CZXud3J4.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll--incLuZS.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-CgZN3AZu.js" crossorigin="">
   </head>
   <body>
     <noscript>TopStrike needs JavaScript. Please turn it on for this page.</noscript>
@@ -131,7 +131,8 @@
         <p id="menu-room" hidden></p>
         <div id="menu-voices" hidden></div>
         <button class="ui" id="change-team" hidden></button>
-        <button class="ui" id="invite" hidden>Invite a friend</button>
+        <button class="ui" id="menu-friends" hidden></button>
+        <button class="ui" id="invite" hidden>Invite with a link</button>
         <div class="invite-box" id="invite-box" hidden></div>
         <button class="ui" id="open-settings">Settings</button>
         <button class="ui" id="open-feedback" hidden>Feedback</button>
@@ -155,6 +156,7 @@
           <button data-page="play">Play</button>
           <button data-page="gear">Gear<em id="career-tag"></em></button>
           <button data-page="career">Career</button>
+          <button data-page="friends">Friends<em id="friends-tag"></em></button>
         </nav>
         <button id="in-room" data-page="online" hidden>You are in a room</button>
         <button id="today" data-page="career" aria-label="Today's goals"></button>
@@ -202,7 +204,7 @@
         </div>
         <div class="lobby">
           <div id="online-list"><h3>Open matches</h3><div id="online-matches"></div></div>
-          <button id="online-rank" data-page="career" hidden></button>
+          <button id="online-rank" data-page="friends" hidden></button>
           <div id="online-rooms">
             <div><b>Your own room</b><small id="rooms-note"></small></div>
             <button class="ui" id="make-room">Create a room</button>
@@ -243,6 +245,9 @@
       </section>
 
       <section class="menu-page" id="page-career" hidden></section>
+      <section class="menu-page" id="page-friends" hidden>
+        <div class="circle"><section><h2>Friends</h2><div class="holds"><div id="friend-list"></div></div></section><section id="ranking"></section></div>
+      </section>
       <section class="menu-page" id="page-account" hidden></section>
       <section class="menu-page" id="page-help" hidden></section>
 
@@ -252,10 +257,13 @@
           <button id="campaign-strip" data-page="campaign"></button><button id="cup-strip" data-page="cup"></button><button id="daily-strip" data-page="daily"></button>
           <button id="range-strip" data-page="range"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21v-6l-1-5 3-3h6l3 3-1 5v6"/><circle cx="12" cy="4" r="2"/><circle cx="12" cy="12" r="1.6"/></svg><span class="what"><b>Practice range</b><small>Every gun is free</small></span></button>
         </div>
-        <div class="versus"><button data-page="practice">With bots</button><button data-page="online"><span>Online</span><i id="online-now" title="Playing online now" hidden></i></button></div>
+        <div class="versus"><button data-page="online"><span>Online</span><i id="online-now" title="Playing online now" hidden></i></button><button data-page="practice">With bots</button></div>
         <button class="ui primary big" id="play-offline">Play</button><button class="ui primary big" id="play-online" hidden>Play now</button>
       </footer>
     </div>
+
+    <div id="friend-call" class="panel" role="status" hidden></div>
+    <dialog id="friends-window" class="panel"><header><h2>Friends</h2><button class="ui quiet" data-close>Close</button></header><div></div></dialog>
 
     <div id="touch-places" hidden>
       <div class="panel">
@@ -284,6 +292,6 @@
     </div>
 
     <div id="loading"><div><h1 translate="no">TOP<span>STRIKE</span></h1><i><u></u></i><p id="loading-text">Loading</p></div></div>
-    <script type="application/json" id="code-files">["assets/index-B_GxO8Jc.js","assets/BitmapFont-D3uZMlCF.js","assets/CanvasRenderer-BImYOFDZ.js","assets/RenderTargetSystem-ao9PCmpD.js","assets/WebGLRenderer-CM5UjdHs.js","assets/WebGPURenderer-Cb5Sbhna.js","assets/browserAll-ROdJaoOl.js","assets/getTexelRangeRects-BihFjBgD.js","assets/init-BEx8v772.js","assets/looks-BZnztysG.js","assets/net-BLBJ34o8.js","assets/webworkerAll-DPk1MjKn.js","assets/index-L8V0VB0V.css","assets/paint_worker-CLghP9tW.js"]</script>
+    <script type="application/json" id="code-files">["assets/index-Dbv_MbFN.js","assets/BitmapFont-g7tLUJJ_.js","assets/CanvasRenderer-BihLJGVI.js","assets/RenderTargetSystem-CZXud3J4.js","assets/WebGLRenderer-Cmxis40K.js","assets/WebGPURenderer-_e0Sk9sP.js","assets/browserAll--incLuZS.js","assets/getTexelRangeRects-C2_fbcjQ.js","assets/init-CgZN3AZu.js","assets/looks-BZnztysG.js","assets/net-Ca5VxrK5.js","assets/webworkerAll-ByKoun8k.js","assets/index-BFtCjoX6.css","assets/paint_worker-CLghP9tW.js"]</script>
   </body>
 </html>
