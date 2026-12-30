@@ -1,4 +1,7 @@
 {
+"Mouse and keyboard: no menu button under the radar any more, Esc opens the menu": "Мышь и клавиатура: под радаром больше нет кнопки меню, его открывает Esc",
+"Menu to leave": "Меню — выйти",
+"Esc to leave": "Esc — выйти",
 "Phone: news about lanterns and achievements no longer covers the fire button": "Телефон: сообщения о фонарях и достижениях больше не закрывают кнопку огня",
 "Alone in an online match, your place waits five minutes after a lost connection": "Если вы один в онлайн-матче, после обрыва связи место ждёт вас пять минут",
 "Alone in an online match, the menu pauses the game, and so does another app on your phone": "Если вы один в онлайн-матче, меню ставит игру на паузу, и другое приложение на телефоне тоже",
@@ -563,7 +566,6 @@
 "Matches": "Матчи",
 "Medals": "Медали",
 "Menu": "Меню",
-"Menu or Esc to leave": "Меню или Esc — выйти",
 "Middle": "Средний",
 "Middle click": "Средняя кнопка",
 "Mint": "Мята",

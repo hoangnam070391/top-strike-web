@@ -1,4 +1,7 @@
 {
+"Mouse and keyboard: no menu button under the radar any more, Esc opens the menu": "鼠标和键盘：雷达下方不再有菜单按钮，按 Esc 打开菜单",
+"Menu to leave": "点菜单离开",
+"Esc to leave": "按 Esc 离开",
 "Phone: news about lanterns and achievements no longer covers the fire button": "手机：灯笼和成就的提示不再挡住开火按钮",
 "Alone in an online match, your place waits five minutes after a lost connection": "在线比赛里只有你一人时，断线后你的位置保留五分钟",
 "Alone in an online match, the menu pauses the game, and so does another app on your phone": "在线比赛里只有你一人时，打开菜单或在手机上切换应用都会暂停游戏",
@@ -563,7 +566,6 @@
 "Matches": "比赛",
 "Medals": "奖章",
 "Menu": "菜单",
-"Menu or Esc to leave": "按菜单或 Esc 离开",
 "Middle": "中",
 "Middle click": "鼠标中键",
 "Mint": "薄荷",

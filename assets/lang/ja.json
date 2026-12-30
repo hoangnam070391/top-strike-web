@@ -1,4 +1,7 @@
 {
+"Mouse and keyboard: no menu button under the radar any more, Esc opens the menu": "マウスとキーボード: レーダーの下のメニューボタンをなくしました。Esc でメニューを開きます",
+"Menu to leave": "メニューから退出",
+"Esc to leave": "Esc で退出",
 "Phone: news about lanterns and achievements no longer covers the fire button": "スマホ: 提灯や実績のお知らせが射撃ボタンを隠さなくなりました",
 "Alone in an online match, your place waits five minutes after a lost connection": "オンライン試合で一人のときは、接続が切れても5分間席が残ります",
 "Alone in an online match, the menu pauses the game, and so does another app on your phone": "オンライン試合で一人のときは、メニューを開くか別のアプリに切り替えるとゲームが一時停止します",
@@ -563,7 +566,6 @@
 "Matches": "試合数",
 "Medals": "メダル",
 "Menu": "メニュー",
-"Menu or Esc to leave": "メニューか Esc で退出",
 "Middle": "中",
 "Middle click": "中クリック",
 "Mint": "ミント",

@@ -1,4 +1,7 @@
 {
+"Mouse and keyboard: no menu button under the radar any more, Esc opens the menu": "Mouse dan keyboard: tidak ada lagi tombol menu di bawah radar, Esc membuka menu",
+"Menu to leave": "Menu untuk keluar",
+"Esc to leave": "Esc untuk keluar",
 "Phone: news about lanterns and achievements no longer covers the fire button": "Ponsel: kabar lentera dan pencapaian tidak lagi menutupi tombol tembak",
 "Alone in an online match, your place waits five minutes after a lost connection": "Sendirian di pertandingan online, tempatmu menunggu lima menit setelah koneksi putus",
 "Alone in an online match, the menu pauses the game, and so does another app on your phone": "Sendirian di pertandingan online, menu menjeda permainan, begitu juga aplikasi lain di ponselmu",
@@ -563,7 +566,6 @@
 "Matches": "Laga",
 "Medals": "Medali",
 "Menu": "Menu",
-"Menu or Esc to leave": "Menu atau Esc untuk keluar",
 "Middle": "Sedang",
 "Middle click": "Klik tengah",
 "Mint": "Mint",

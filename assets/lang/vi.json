@@ -1,4 +1,7 @@
 {
+"Mouse and keyboard: no menu button under the radar any more, Esc opens the menu": "Chuột và bàn phím: bỏ nút Menu dưới radar, bấm Esc để mở menu",
+"Menu to leave": "Bấm Menu để thoát",
+"Esc to leave": "Esc để thoát",
 "Phone: news about lanterns and achievements no longer covers the fire button": "Điện thoại: ô báo đèn lồng và thành tích không còn che nút bắn",
 "Alone in an online match, your place waits five minutes after a lost connection": "Khi chỉ có mình bạn trong trận online, mất kết nối thì chỗ của bạn được giữ 5 phút",
 "Alone in an online match, the menu pauses the game, and so does another app on your phone": "Khi chỉ có mình bạn trong trận online, mở menu hay chuyển app trên điện thoại đều tạm dừng game",
@@ -563,7 +566,6 @@
 "Matches": "Trận",
 "Medals": "Huy chương",
 "Menu": "Menu",
-"Menu or Esc to leave": "Menu hoặc Esc để thoát",
 "Middle": "Giữa",
 "Middle click": "Chuột giữa",
 "Mint": "Bạc hà",

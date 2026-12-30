@@ -1,4 +1,7 @@
 {
+"Mouse and keyboard: no menu button under the radar any more, Esc opens the menu": "Maus und Tastatur: kein Menüknopf mehr unter dem Radar, Esc öffnet das Menü",
+"Menu to leave": "Menü zum Verlassen",
+"Esc to leave": "Esc zum Verlassen",
 "Phone: news about lanterns and achievements no longer covers the fire button": "Handy: Meldungen über Laternen und Erfolge verdecken die Feuertaste nicht mehr",
 "Alone in an online match, your place waits five minutes after a lost connection": "Allein in einem Online-Match wartet dein Platz nach einem Verbindungsabbruch fünf Minuten",
 "Alone in an online match, the menu pauses the game, and so does another app on your phone": "Allein in einem Online-Match hält das Menü das Spiel an, eine andere App auf dem Handy auch",
@@ -563,7 +566,6 @@
 "Matches": "Matches",
 "Medals": "Medaillen",
 "Menu": "Menü",
-"Menu or Esc to leave": "Menü oder Esc zum Verlassen",
 "Middle": "Mittel",
 "Middle click": "Mittelklick",
 "Mint": "Minze",
