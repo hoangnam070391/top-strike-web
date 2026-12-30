@@ -14,8 +14,8 @@
     <link rel="manifest" href="app.webmanifest" />
     <title>TopStrike</title>
     <meta name="description" content="Free top-down tactical shooter in the browser. Plant or defuse the bomb, buy guns, play with friends or against bots. Nothing to install." />
-    <script type="module" crossorigin src="./assets/index-4Jt8FRlo.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B0ntGgzl.css">
+    <script type="module" crossorigin src="./assets/index-CnoMC8Ad.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BL9WsaW-.css">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="TopStrike">
@@ -36,15 +36,17 @@
     <link rel="preload" href="./assets/maps/drydock_card.webp?v=Lnd0lFsg" as="image">
     <link rel="preload" href="./assets/maps/frostworks.json?v=N3eZOhPm" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/frostworks_card.webp?v=BTjYaLzs" as="image">
+    <link rel="preload" href="./assets/maps/hamlet.json?v=1Qv1AuT4" as="fetch" crossorigin="">
+    <link rel="preload" href="./assets/maps/hamlet_card.webp?v=-JYk3lgm" as="image">
     <link rel="preload" href="./assets/maps/lantern.json?v=_6He-g_c" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/lantern_card.webp?v=RDLIYpi0" as="image">
     <link rel="preload" href="./assets/maps/oasis.json?v=IcyF4QME" as="fetch" crossorigin="">
     <link rel="preload" href="./assets/maps/oasis_card.webp?v=GVW1TtsS" as="image">
-    <link rel="modulepreload" href="./assets/WebGLRenderer-Vfa6PQ03.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/getTexelRangeRects-Dahx4UOO.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/RenderTargetSystem-CpDUh7A0.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/browserAll-BGVb5UEW.js" crossorigin="">
-    <link rel="modulepreload" href="./assets/init-C9aaxjkg.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/WebGLRenderer-BgpK-sIq.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/getTexelRangeRects-C2F6VLLf.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/RenderTargetSystem-DEpXQxAq.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/browserAll-DdywrRp7.js" crossorigin="">
+    <link rel="modulepreload" href="./assets/init-DucIBHvS.js" crossorigin="">
   </head>
   <body>
     <noscript>TopStrike needs JavaScript. Please turn it on for this page.</noscript>
@@ -126,6 +128,7 @@
       <div id="result" class="panel" hidden></div>
       <div id="daily-result" class="panel" hidden></div>
       <div id="cards" class="panel" hidden></div>
+      <div id="gold-card" hidden></div>
       <div id="buy" class="panel" hidden></div>
       <div id="menu" class="panel" hidden>
         <h2 id="menu-title">Menu</h2>
@@ -185,6 +188,8 @@
                 <div class="map-cards" id="map-cards" role="radiogroup" aria-label="Map"></div>
                 <div class="options">
                   <details name="option" id="bots-choice"><summary><small>Bots</small><b></b></summary><div><div class="segments" id="pick-bots" aria-label="Bots"></div><p id="bots-text"></p></div></details>
+                  <details name="option" id="level-choice"><summary><small>Difficulty</small><b></b></summary><div><div class="segments" id="pick-level" aria-label="Difficulty"></div><p id="level-text"></p></div></details>
+                  <button id="lamps-row" class="lamps-row" title="Lanterns" hidden></button>
                   <details name="option" id="side-choice"><summary><small>Your side</small><b></b></summary><div><div class="segments" id="pick-side" aria-label="Your side"></div></div></details>
                   <details name="option" id="length-choice"><summary><small>First to</small><b></b></summary><div><div class="segments" id="pick-length" aria-label="First to"></div><p id="play-note"></p></div></details>
                 </div>
@@ -202,7 +207,7 @@
       <section class="menu-page deck-page" id="page-online" hidden>
         <div class="deck" id="online-modes">
           <div class="segments mode-cards" id="pick-online-mode" aria-label="Mode"></div>
-          <div class="deck-body"><p id="online-text"></p><p id="online-note" role="status"></p><div id="menu-status" role="status"></div></div>
+          <div class="deck-body"><p id="online-text"></p><div class="segments" id="pick-online-level" aria-label="Difficulty"></div><button id="online-lamps" class="lamps-row" title="Lanterns"></button><p id="online-note" role="status"></p><div id="menu-status" role="status"></div></div>
         </div>
         <div class="lobby">
           <div id="online-list"><h3>Open matches</h3><div id="online-matches"></div></div>
@@ -256,12 +261,14 @@
         <div class="choice"><h3>Mode</h3><div class="segments" id="pick-room-mode"></div><p id="room-mode-text"></p></div>
         <div class="choice"><h3>Map</h3><div class="map-cards" id="room-map-cards" role="radiogroup" aria-label="Map"></div></div>
         <div class="choice" id="room-bots"><h3>Bots</h3><div class="segments" id="pick-room-bots"></div></div>
+        <div class="choice" id="room-level"><h3>Difficulty</h3><div class="segments" id="pick-room-level"></div></div>
         <div class="choice" id="room-length"><h3>First to</h3><div class="segments" id="pick-room-length"></div></div>
       </div>
     </dialog>
     <dialog id="password-window" class="panel"><form><h2></h2><p></p><input id="password-field" maxlength="16" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Password" aria-label="Password" />
       <footer><button class="ui" type="button" data-close>Cancel</button><button class="ui" type="button" id="password-off"></button><button class="ui primary" id="password-set"></button></footer></form>
     </dialog>
+    <dialog id="lamps-window" class="panel"><header><h2>Twelve lanterns</h2><button class="ui quiet" data-close>Close</button></header><div></div></dialog>
     <dialog id="friends-window" class="panel"><header><h2>Friends</h2><button class="ui quiet" data-close>Close</button></header><div></div></dialog>
 
     <div id="touch-places" hidden>
@@ -292,6 +299,6 @@
     </div>
 
     <div id="loading"><div><h1 translate="no">TOP<span>STRIKE</span></h1><i><u></u></i><p id="loading-text">Loading</p></div></div>
-    <script type="application/json" id="code-files">["assets/index-4Jt8FRlo.js","assets/BitmapFont-DsH8dfsQ.js","assets/CanvasRenderer-DZvkTNj_.js","assets/RenderTargetSystem-CpDUh7A0.js","assets/WebGLRenderer-Vfa6PQ03.js","assets/WebGPURenderer-CxWsCeFQ.js","assets/browserAll-BGVb5UEW.js","assets/getTexelRangeRects-Dahx4UOO.js","assets/init-C9aaxjkg.js","assets/looks-BZnztysG.js","assets/net-CSU0YUEx.js","assets/undead-DiCWL41N.js","assets/webworkerAll-DL9A2xrF.js","assets/index-B0ntGgzl.css","assets/paint_worker-CLghP9tW.js"]</script>
+    <script type="application/json" id="code-files">["assets/index-CnoMC8Ad.js","assets/BitmapFont-C1uXBcPA.js","assets/CanvasRenderer-BtVGRIsA.js","assets/RenderTargetSystem-DEpXQxAq.js","assets/WebGLRenderer-BgpK-sIq.js","assets/WebGPURenderer-DFOI5BU8.js","assets/browserAll-DdywrRp7.js","assets/getTexelRangeRects-C2F6VLLf.js","assets/init-DucIBHvS.js","assets/looks-DNhMEF76.js","assets/net-B-kQOZRw.js","assets/undead-BKAwfYCY.js","assets/webworkerAll-CeWdeCW7.js","assets/index-BL9WsaW-.css","assets/paint_worker-DKp9YftC.js"]</script>
   </body>
 </html>
