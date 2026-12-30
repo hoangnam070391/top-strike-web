@@ -1,4 +1,10 @@
 {
+"The lanterns of the village no longer go dark after another map": "別のマップの後に村の提灯が消えなくなりました",
+"The menu fits smaller windows": "小さいウィンドウでもメニューが収まります",
+"Alone in an online match, the game waits for you while your connection is bad": "オンライン試合で一人のときは、接続が悪い間ゲームが待ちます",
+"Zombies without a network: choose \"Solo\" beside \"Online\"": "ネットワークなしでゾンビ: 「オンライン」の隣の「ソロ」を選択",
+"Zombies: the sentry gun turns calmly, keeps its target and hits it": "ゾンビ: セントリーガンが滑らかに回り、狙った相手を撃ち続けて当てます",
+"Solo": "ソロ",
 "Zombies: cards and lanterns fit on small phones": "ゾンビ：小さいスマホでもカードと灯籠が収まるように",
 "Zombies: no more AWP on the gun card, it was too slow for a pack": "ゾンビ：銃カードからAWPを削除。群れ相手には遅すぎたため",
 "Zombies: the score table and the menu show the upgrades you have": "ゾンビ：スコア表とメニューで取得した強化を確認可能",

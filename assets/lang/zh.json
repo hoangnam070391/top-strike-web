@@ -1,4 +1,10 @@
 {
+"The lanterns of the village no longer go dark after another map": "玩过其他地图后，村里的灯笼不再熄灭",
+"The menu fits smaller windows": "菜单适应较小的窗口",
+"Alone in an online match, the game waits for you while your connection is bad": "在线比赛里只有你一人时，网络不好游戏会等你",
+"Zombies without a network: choose \"Solo\" beside \"Online\"": "没有网络也能打僵尸：选择“在线”旁边的“单人”",
+"Zombies: the sentry gun turns calmly, keeps its target and hits it": "僵尸：哨戒机枪转动平稳，盯住目标并打中它",
+"Solo": "单人",
 "Zombies: cards and lanterns fit on small phones": "僵尸：卡片和灯笼在小屏手机上也能完整显示",
 "Zombies: no more AWP on the gun card, it was too slow for a pack": "僵尸：枪械卡不再出现 AWP，它对付尸群太慢",
 "Zombies: the score table and the menu show the upgrades you have": "僵尸：计分板和菜单会显示你已有的升级",

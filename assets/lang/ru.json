@@ -1,4 +1,10 @@
 {
+"The lanterns of the village no longer go dark after another map": "Фонари в деревне больше не гаснут после другой карты",
+"The menu fits smaller windows": "Меню помещается в маленькие окна",
+"Alone in an online match, the game waits for you while your connection is bad": "Если вы один в онлайн-матче, игра ждёт вас, пока связь плохая",
+"Zombies without a network: choose \"Solo\" beside \"Online\"": "Зомби без сети: выберите «Соло» рядом с «Онлайн»",
+"Zombies: the sentry gun turns calmly, keeps its target and hits it": "Зомби: турель поворачивается плавно, держит цель и попадает в неё",
+"Solo": "Соло",
 "Zombies: cards and lanterns fit on small phones": "Зомби: карты и фонари помещаются на маленьких телефонах",
 "Zombies: no more AWP on the gun card, it was too slow for a pack": "Зомби: на карте оружия больше нет AWP, она слишком медленная против стаи",
 "Zombies: the score table and the menu show the upgrades you have": "Зомби: таблица счёта и меню показывают ваши улучшения",
