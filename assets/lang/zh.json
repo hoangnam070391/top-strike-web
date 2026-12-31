@@ -1,4 +1,8 @@
 {
+"Zombies: fewer mines, but each one hits harder, and only one ring of them at a time": "僵尸：地雷变少但威力更大，同时只有一圈地雷",
+"Zombies: the sentry gun can be moved only between two waves": "僵尸：哨戒机枪只能在两波之间移动",
+"Zombies: they get much stronger from wave to wave": "僵尸：一波比一波强得多",
+"Shoots by itself. In a wave it stays where it stands": "自动射击。一波进行中不能移动",
 "After a death the walls no longer lean, and small words on phones are bigger": "阵亡后墙壁不再倾斜，手机上的小字也变大了",
 "Screen shake is off from now on. You can turn it on in the settings": "屏幕震动现在默认关闭，可在设置中打开",
 "Online, Wingman takes 4 players and Retakes 8. The bomb of Wingman takes 30 seconds": "在线时双人组最多 4 人，回防最多 8 人。双人组的炸弹 30 秒后爆炸",
@@ -99,7 +103,6 @@
 "40 mm drum": "40 毫米弹鼓",
 "Fire jumps from the dead to all around": "火焰从死者蔓延到周围",
 "Dragon's breath": "龙息",
-"Shoots by itself, where you put it": "放在哪里，就在哪里自动射击",
 "Sentry gun": "哨戒机枪",
 "Lures the pack, then explodes": "引来尸群，然后爆炸",
 "Radio bait": "收音机诱饵",

@@ -1,4 +1,8 @@
 {
+"Zombies: fewer mines, but each one hits harder, and only one ring of them at a time": "Zombis: menos minas, pero cada una pega más, y solo un anillo a la vez",
+"Zombies: the sentry gun can be moved only between two waves": "Zombis: la torreta solo se puede mover entre dos oleadas",
+"Zombies: they get much stronger from wave to wave": "Zombis: se vuelven mucho más fuertes de oleada en oleada",
+"Shoots by itself. In a wave it stays where it stands": "Dispara sola. Durante una oleada se queda donde está",
 "After a death the walls no longer lean, and small words on phones are bigger": "Tras morir, las paredes ya no se inclinan, y las letras pequeñas en el móvil son más grandes",
 "Screen shake is off from now on. You can turn it on in the settings": "El temblor de pantalla está desactivado. Puedes activarlo en los ajustes",
 "Online, Wingman takes 4 players and Retakes 8. The bomb of Wingman takes 30 seconds": "En línea, Compañeros admite 4 jugadores y Retomas 8. La bomba de Compañeros tarda 30 segundos",
@@ -99,7 +103,6 @@
 "40 mm drum": "Tambor de 40 mm",
 "Fire jumps from the dead to all around": "El fuego salta de los muertos a los de alrededor",
 "Dragon's breath": "Aliento de dragón",
-"Shoots by itself, where you put it": "Dispara sola donde la pongas",
 "Sentry gun": "Torreta",
 "Lures the pack, then explodes": "Atrae a la horda y explota",
 "Radio bait": "Radio cebo",

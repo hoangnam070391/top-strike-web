@@ -1,4 +1,8 @@
 {
+"Zombies: fewer mines, but each one hits harder, and only one ring of them at a time": "Зомби: мин меньше, но каждая бьёт сильнее, и кольцо из них только одно",
+"Zombies: the sentry gun can be moved only between two waves": "Зомби: турель можно переставить только между волнами",
+"Zombies: they get much stronger from wave to wave": "Зомби: с каждой волной они становятся намного сильнее",
+"Shoots by itself. In a wave it stays where it stands": "Стреляет сама. Во время волны её не переставить",
 "After a death the walls no longer lean, and small words on phones are bigger": "После смерти стены больше не наклоняются, а мелкий текст на телефоне стал крупнее",
 "Screen shake is off from now on. You can turn it on in the settings": "Тряска экрана теперь выключена. Включить можно в настройках",
 "Online, Wingman takes 4 players and Retakes 8. The bomb of Wingman takes 30 seconds": "Онлайн в «Напарниках» 4 места, в «Возвратах» 8. Бомба в «Напарниках» взрывается через 30 секунд",
@@ -99,7 +103,6 @@
 "40 mm drum": "40-мм барабан",
 "Fire jumps from the dead to all around": "Огонь перекидывается с мёртвых на всех вокруг",
 "Dragon's breath": "Дыхание дракона",
-"Shoots by itself, where you put it": "Сама стреляет там, где поставишь",
 "Sentry gun": "Турель",
 "Lures the pack, then explodes": "Приманивает стаю и взрывается",
 "Radio bait": "Радиоприманка",

@@ -1,4 +1,8 @@
 {
+"Zombies: fewer mines, but each one hits harder, and only one ring of them at a time": "ゾンビ：地雷は減ったが一つが強力に。輪は一度に一つだけ",
+"Zombies: the sentry gun can be moved only between two waves": "ゾンビ：セントリーガンを動かせるのはウェーブの合間だけ",
+"Zombies: they get much stronger from wave to wave": "ゾンビ：ウェーブが進むほど、ずっと強くなる",
+"Shoots by itself. In a wave it stays where it stands": "自動で撃つ。ウェーブ中は動かせない",
 "After a death the walls no longer lean, and small words on phones are bigger": "倒された後に壁が傾かなくなり、スマホの小さな文字が大きくなった",
 "Screen shake is off from now on. You can turn it on in the settings": "画面の揺れは最初からオフに。設定でオンにできる",
 "Online, Wingman takes 4 players and Retakes 8. The bomb of Wingman takes 30 seconds": "オンラインのウィングマンは4人、奪回は8人まで。ウィングマンの爆弾は30秒",
@@ -99,7 +103,6 @@
 "40 mm drum": "40mmドラム",
 "Fire jumps from the dead to all around": "倒れた敵から周りに燃え移る",
 "Dragon's breath": "ドラゴンブレス",
-"Shoots by itself, where you put it": "置いた場所で自動射撃",
 "Sentry gun": "セントリーガン",
 "Lures the pack, then explodes": "群れを引き寄せて爆発",
 "Radio bait": "おとりラジオ",

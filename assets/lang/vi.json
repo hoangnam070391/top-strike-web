@@ -1,4 +1,8 @@
 {
+"Zombies: fewer mines, but each one hits harder, and only one ring of them at a time": "Zombie: ít mìn hơn nhưng mỗi quả mạnh hơn, và mỗi lúc chỉ có một vòng mìn",
+"Zombies: the sentry gun can be moved only between two waves": "Zombie: súng canh chỉ dời được giữa hai đợt",
+"Zombies: they get much stronger from wave to wave": "Zombie: càng về sau càng mạnh hơn nhiều",
+"Shoots by itself. In a wave it stays where it stands": "Tự bắn. Trong đợt thì không dời chỗ được",
 "After a death the walls no longer lean, and small words on phones are bigger": "Khi chết, tường không còn bị nghiêng, và chữ nhỏ trên điện thoại đã to hơn",
 "Screen shake is off from now on. You can turn it on in the settings": "Rung màn hình giờ tắt sẵn. Bạn có thể bật lại trong cài đặt",
 "Online, Wingman takes 4 players and Retakes 8. The bomb of Wingman takes 30 seconds": "Online: Đôi bạn có 4 chỗ, Chiếm lại có 8 chỗ. Bom của Đôi bạn nổ sau 30 giây",
@@ -99,7 +103,6 @@
 "40 mm drum": "Ổ đạn 40 mm",
 "Fire jumps from the dead to all around": "Con nào chết cháy, lửa lan ra xung quanh",
 "Dragon's breath": "Hơi thở rồng",
-"Shoots by itself, where you put it": "Tự bắn ở chỗ bạn đặt",
 "Sentry gun": "Súng canh",
 "Lures the pack, then explodes": "Dụ cả bầy lại rồi nổ",
 "Radio bait": "Đài dụ",

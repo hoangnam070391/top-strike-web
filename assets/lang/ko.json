@@ -1,4 +1,8 @@
 {
+"Zombies: fewer mines, but each one hits harder, and only one ring of them at a time": "좀비: 지뢰는 줄었지만 하나하나가 더 강하고, 지뢰 고리는 한 번에 하나뿐입니다",
+"Zombies: the sentry gun can be moved only between two waves": "좀비: 자동 포탑은 웨이브 사이에만 옮길 수 있습니다",
+"Zombies: they get much stronger from wave to wave": "좀비: 웨이브가 지날수록 훨씬 강해집니다",
+"Shoots by itself. In a wave it stays where it stands": "스스로 사격. 웨이브 중에는 옮길 수 없음",
 "After a death the walls no longer lean, and small words on phones are bigger": "죽은 뒤 벽이 기울어 보이지 않고, 휴대폰의 작은 글자가 커졌습니다",
 "Screen shake is off from now on. You can turn it on in the settings": "화면 흔들림이 이제 꺼져 있습니다. 설정에서 켤 수 있습니다",
 "Online, Wingman takes 4 players and Retakes 8. The bomb of Wingman takes 30 seconds": "온라인에서 윙맨은 4명, 탈환은 8명까지. 윙맨의 폭탄은 30초",
@@ -99,7 +103,6 @@
 "40 mm drum": "40mm 드럼",
 "Fire jumps from the dead to all around": "죽은 적에게서 주변으로 불이 번짐",
 "Dragon's breath": "용의 숨결",
-"Shoots by itself, where you put it": "놓은 자리에서 스스로 사격",
 "Sentry gun": "자동 포탑",
 "Lures the pack, then explodes": "무리를 유인한 뒤 폭발",
 "Radio bait": "라디오 미끼",
