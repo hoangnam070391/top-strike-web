@@ -1,4 +1,6 @@
 {
+"Phone: the words on the mode picture no longer cover the faces": "スマホ：モード画像の文字が顔に重ならなくなりました",
+"Phone: the close button of the scores no longer covers the numbers, and no name is cut off in a match": "スマホ：スコア表の閉じるボタンが数字に重ならなくなり、試合中の名前も切れなくなりました",
 "Phone: after you turned it, the game filled only a part of the screen": "スマホ：向きを変えると、ゲームが画面の一部にしか表示されませんでした",
 "Phone: names, arrows, markers and the radar are sharp now": "スマホ：名前、矢印、目印、レーダーがくっきり見えるようになりました",
 "The easy bots of your very first match no longer stay for the matches after it": "最初の試合の弱いボットが、次の試合からも続くことはなくなりました",
