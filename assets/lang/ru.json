@@ -1,4 +1,9 @@
 {
+"Zombies: tap a locked difficulty and it says how to open it": "Зомби: нажмите на закрытую сложность, и она скажет, как её открыть",
+"Zombies: you see the last one fall before the upgrade cards come": "Зомби: вы видите, как падает последний, и только потом появляются карты улучшений",
+"Win Hard first": "Сначала пройдите «Сильные»",
+"Win Normal first": "Сначала пройдите «Обычные»",
+"The game notices by itself where it is too hard, when it stutters and what drains the battery of a phone. It tells us without a name, and you can turn that off in the settings": "Игра сама замечает, где она слишком сложна, когда подтормаживает и что сажает батарею телефона. Она сообщает нам об этом без имён, и это можно отключить в настройках",
 "Phone: the exercises of the practice range no longer lie under your left thumb": "Телефон: список упражнений на стрельбище больше не лежит под левым большим пальцем",
 "Grenade {0} of {1}": "Граната {0} из {1}",
 "Target {0} of {1}": "Мишень {0} из {1}",

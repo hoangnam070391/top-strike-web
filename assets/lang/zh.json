@@ -1,4 +1,9 @@
 {
+"Zombies: tap a locked difficulty and it says how to open it": "僵尸：点击锁定的难度会显示解锁方法",
+"Zombies: you see the last one fall before the upgrade cards come": "僵尸：看到最后一只倒下后才会出现升级卡",
+"Win Hard first": "先通关困难",
+"Win Normal first": "先通关普通",
+"The game notices by itself where it is too hard, when it stutters and what drains the battery of a phone. It tells us without a name, and you can turn that off in the settings": "游戏会自己发现哪里太难、何时卡顿、什么在消耗手机电量。它会不带姓名地告诉我们，你也可以在设置中关闭",
 "Phone: the exercises of the practice range no longer lie under your left thumb": "手机：靶场的练习列表不再位于左手拇指下方",
 "Grenade {0} of {1}": "手雷 {0} / {1}",
 "Target {0} of {1}": "目标 {0} / {1}",

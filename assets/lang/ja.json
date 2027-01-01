@@ -1,4 +1,9 @@
 {
+"Zombies: tap a locked difficulty and it says how to open it": "ゾンビ：ロック中の難易度をタップすると開放条件が出ます",
+"Zombies: you see the last one fall before the upgrade cards come": "ゾンビ：最後の1体が倒れるのを見てから強化カードが出ます",
+"Win Hard first": "まず「強い」をクリア",
+"Win Normal first": "まず「普通」をクリア",
+"The game notices by itself where it is too hard, when it stutters and what drains the battery of a phone. It tells us without a name, and you can turn that off in the settings": "難しすぎる場所、カクつき、スマホの電池の減りをゲームが自分で見つけます。名前なしで私たちに伝わり、設定でオフにできます",
 "Phone: the exercises of the practice range no longer lie under your left thumb": "スマホ：射撃場の練習メニューが左手の親指に重ならなくなりました",
 "Grenade {0} of {1}": "グレネード {0} / {1}",
 "Target {0} of {1}": "的 {0} / {1}",
